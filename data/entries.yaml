@@ -861,3 +861,48 @@
   - https://github.com/AML-memory/agent-memory-leaderboard
   category: benchmarks_evaluation
   source: curated-2026-12
+- name: "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It"
+  year: 2026
+  type: Benchmark
+  scope: long
+  key_idea: "Uses controlled vendor onboarding tasks to isolate state preservation failures from failures to verify stored state."
+  links:
+  - https://arxiv.org/abs/2612.11030
+  category: benchmarks_evaluation
+  source: curated-2026-12-14
+- name: "Knowing What is Missing: Efficient Conversational Memory via Explicit Evidence-Gap Tracking"
+  year: 2025
+  type: Paper
+  scope: long
+  key_idea: "Tracks evidence and unresolved gaps to route retrieval, reflection, and answering within compact conversational memory state."
+  links:
+  - https://arxiv.org/abs/2512.20237
+  category: repr_vector_retrieval
+  source: curated-2026-12-14
+- name: "Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents"
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: "Compares memory substrates across agent tasks, revealing retrieval, scalability, and efficiency trade-offs."
+  links:
+  - https://arxiv.org/abs/2608.15008
+  category: benchmarks_evaluation
+  source: curated-2026-12-14
+- name: "Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents"
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: "Learns backend-agnostic memory retrieval and consolidation policies online using contextual bandits and task feedback."
+  links:
+  - https://arxiv.org/abs/2607.13591
+  category: write_update_forget
+  source: curated-2026-12-14
+- name: "Agent Zero Memory: Provenance-Aware Long-Term Memory for LLM Agents"
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: "Combines episodic timelines, entity graphs, and citation-grounded hierarchical documents with routed retrieval."
+  links:
+  - https://arxiv.org/abs/2608.29606
+  category: repr_hybrid_hierarchical
+  source: curated-2026-12-14
