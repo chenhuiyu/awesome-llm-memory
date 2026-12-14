@@ -2,8 +2,8 @@
 
 > LLM/Agent Memory 资源清单：论文、仓库、评测、数据集。
 
-**最后更新：2026-12-12**
-**统计：** 共 91 条 · Paper 48 · Repo 13 · Benchmark 23 · Dataset 7
+**最后更新：2026-12-14**
+**统计：** 共 96 条 · Paper 52 · Repo 13 · Benchmark 24 · Dataset 7
 
 [English](./README.md) | 中文
 
@@ -68,6 +68,7 @@
 |---|---:|---|---|---|
 | [RAGAs](https://arxiv.org/abs/2309.15217) | 2023 | Paper | short | Provides reference-free metrics to evaluate retrieval-augmented generation pipelines end-to-end. |
 | [SELF-RAG](https://arxiv.org/abs/2310.11511) | 2023 | Paper | short | Trains models to self-retrieve and self-critique, improving controllability and factual grounding in generation. |
+| [Knowing What is Missing: Efficient Conversational Memory via Explicit Evidence-Gap Tracking](https://arxiv.org/abs/2512.20237) | 2025 | Paper | long | Tracks evidence and unresolved gaps to route retrieval, reflection, and answering within compact conversational memory state. |
 | [Mem0 paper](https://arxiv.org/abs/2504.19413) | 2025 | Paper | user | Extracts and consolidates salient conversational memories with retrieval and an optional graph representation. |
 
 ## 5. 记忆表征——图/知识记忆
@@ -83,6 +84,7 @@
 | [MemGPT](https://arxiv.org/abs/2310.08560) | 2023 | Paper | long | Introduces virtual memory-style paging to extend LLM context with persistent long-term memory. |
 | [Hindsight paper](https://arxiv.org/abs/2512.12818) | 2025 | Paper | long | Separates facts, experiences, entity summaries, and beliefs through retain, recall, and reflect operations. |
 | [MemOS](https://arxiv.org/abs/2507.03724) | 2025 | Paper | long | Introduces an operating-system abstraction for managing multiple memory representations and their lifecycles. |
+| [Agent Zero Memory: Provenance-Aware Long-Term Memory for LLM Agents](https://arxiv.org/abs/2608.29606) | 2026 | Paper | long | Combines episodic timelines, entity graphs, and citation-grounded hierarchical documents with routed retrieval. |
 | [EverMemOS](https://arxiv.org/abs/2601.02163) | 2026 | Paper | long | Converts dialogue streams into episodic memory cells and organizes them for long-horizon reasoning. |
 | [Long-Term Agent Memory through Complementary Curation and Consolidation](https://arxiv.org/abs/2610.39790) | 2026 | Paper | long | Combines episodic and relational memory with consolidation for long-horizon dialogue. |
 | [MMMem](https://arxiv.org/abs/2611.30287) | 2026 | Paper | long | Consolidates source-linked text, image, and document evidence into reusable task-specific multimodal experience. |
@@ -95,6 +97,7 @@
 | [Memory-R1](https://arxiv.org/abs/2508.19828) | 2025 | Paper | long | Uses reinforcement learning to train agents to manage and exploit external memories. |
 | [AgeMem](https://arxiv.org/abs/2601.01885) | 2026 | Paper | long | Learns unified short-term and long-term memory management through explicit tool actions. |
 | [MEMOIR](https://arxiv.org/abs/2611.07631) | 2026 | Paper | long | Screens memory merges for evidence preservation and revises retrieval priorities using answer attribution. |
+| [Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents](https://arxiv.org/abs/2607.13591) | 2026 | Paper | long | Learns backend-agnostic memory retrieval and consolidation policies online using contextual bandits and task feedback. |
 | [MemRefine](https://arxiv.org/abs/2606.13177) | 2026 | Paper | long | Uses an LLM judge to merge, delete, or preserve memories under a fixed storage budget. |
 | [The Epistemics of Agent Memory](https://arxiv.org/abs/2609.33013) | 2026 | Paper | long | Studies consolidation decisions and evaluates when experience should be abstracted under token constraints. |
 
@@ -122,8 +125,10 @@
 | [PersonaBench](https://aclanthology.org/2025.findings-acl.49.pdf) | 2025 | Benchmark | short | Defines evaluation settings and metrics for long-horizon memory, retrieval quality, and consistency. |
 | [PREFEVAL](https://arxiv.org/pdf/2502.09597) | 2025 | Benchmark | short | Seed-curated memory resource for LLM/agent memory workflows. |
 | [Agent Memory Leaderboard (AML)](https://github.com/AML-memory/agent-memory-leaderboard) | 2026 | Benchmark | long | Provides a shared evaluation platform with textual, coding, and multimodal agent memory tracks. |
+| [Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents](https://arxiv.org/abs/2608.15008) | 2026 | Paper | long | Compares memory substrates across agent tasks, revealing retrieval, scalability, and efficiency trade-offs. |
 | [KnowMe-Bench](https://arxiv.org/abs/2601.04745) | 2026 | Benchmark | short | Defines evaluation settings and metrics for long-horizon memory, retrieval quality, and consistency. |
 | [LongMemEval-V2](https://arxiv.org/abs/2605.12493) | 2026 | Benchmark | long | Evaluates whether agents can accumulate practical experience in customized environments over long trajectories. |
+| [Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It](https://arxiv.org/abs/2612.11030) | 2026 | Benchmark | long | Uses controlled vendor onboarding tasks to isolate state preservation failures from failures to verify stored state. |
 | [MemEval](https://github.com/ProsusAI/MemEval) | Unknown | Repo | long | Provides a common harness for evaluating memory systems on LoCoMo and LongMemEval. |
 
 ## 9. 数据集
