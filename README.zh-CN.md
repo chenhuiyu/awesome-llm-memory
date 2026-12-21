@@ -2,8 +2,8 @@
 
 > LLM/Agent Memory 资源清单：论文、仓库、评测、数据集。
 
-**最后更新：2026-12-14**
-**统计：** 共 96 条 · Paper 52 · Repo 13 · Benchmark 24 · Dataset 7
+**最后更新：2026-12-21**
+**统计：** 共 97 条 · Paper 52 · Repo 14 · Benchmark 24 · Dataset 7
 
 [English](./README.md) | 中文
 
@@ -24,6 +24,7 @@
 |---|---:|---|---|---|
 | [MemoryLLM repo](https://github.com/wangyu-ustc/MemoryLLM) | 2024 | Repo | long | Explicit memory tokens with retrieval-augmented updates. |
 | [A-mem](https://github.com/agiresearch/A-mem) | 2025 | Repo | long | Agentic memory pipeline for write/retrieve decisions. |
+| [cachly MCP server](https://github.com/cachly-dev/cachly-mcp) | 2026 | Repo | user | Hosted team memory for coding agents over MCP, hybrid retrieval; Apache-2.0 server; LoCoMo 90.71, LongMemEval 89.60 (self-run, OmniMemEval). |
 | [EverOS (formerly EverMemOS)](https://github.com/EverMind-AI/EverOS) | Unknown | Repo | long | Provides a portable local-first memory layer shared across agents and applications. |
 | [Haystack](https://github.com/deepset-ai/haystack) | Unknown | Repo | short | Seed-curated memory resource for LLM/agent memory workflows. |
 | [Hindsight](https://github.com/hindsightai/hindsight) | Unknown | Repo | long | Implements structured agent memory with retention, retrieval, and reflection. |
