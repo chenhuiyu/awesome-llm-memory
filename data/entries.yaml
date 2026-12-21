@@ -906,3 +906,12 @@
   - https://arxiv.org/abs/2608.29606
   category: repr_hybrid_hierarchical
   source: curated-2026-12-14
+- name: cachly MCP server
+  year: 2026
+  type: Repo
+  scope: user
+  key_idea: "Hosted team memory for coding agents over MCP, hybrid retrieval; Apache-2.0 server; LoCoMo 90.71, LongMemEval 89.60 (self-run, OmniMemEval)."
+  links:
+  - https://github.com/cachly-dev/cachly-mcp
+  category: systems_frameworks
+  source: curated-2026-12-21
