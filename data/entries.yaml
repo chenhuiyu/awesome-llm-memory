@@ -1,3 +1,452 @@
+- name: HotpotQA
+  year: 2018
+  type: Dataset
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://aclanthology.org/D18-1259.pdf
+  category: datasets
+  source: A
+- name: BEIR
+  year: 2021
+  type: Benchmark
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://arxiv.org/abs/2104.08663
+  category: benchmarks_evaluation
+  source: D
+- name: MuSiQue
+  year: 2021
+  type: Dataset
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://arxiv.org/abs/2108.00573
+  category: datasets
+  source: D
+- name: QuALITY
+  year: 2021
+  type: Dataset
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://arxiv.org/abs/2112.08608
+  category: datasets
+  source: D
+- name: MTEB
+  year: 2022
+  type: Benchmark
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://arxiv.org/abs/2210.07316
+  category: benchmarks_evaluation
+  source: D
+- name: Recurrent Memory Transformer
+  year: 2022
+  type: Paper
+  scope: long
+  key_idea: Maintains recurrent memory states across segments to scale sequence modeling
+    beyond fixed windows.
+  links:
+  - https://arxiv.org/abs/2207.06881
+  category: repr_summary_notes
+  source: D
+- name: WebShop
+  year: 2022
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2207.01206
+  category: repr_summary_notes
+  source: A
+- name: LongBench
+  year: 2023
+  type: Benchmark
+  scope: long
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/abs/2308.14508
+  category: benchmarks_evaluation
+  source: A
+- name: Generative Agents
+  year: 2023
+  type: Paper
+  scope: long
+  key_idea: Combines observation, reflection, and planning to simulate believable
+    long-term agent behavior.
+  links:
+  - https://arxiv.org/abs/2304.03442
+  category: repr_summary_notes
+  source: D
+- name: LongMem
+  year: 2023
+  type: Paper
+  scope: long
+  key_idea: Enhances transformers with long-term memory modules for better extrapolation
+    to lengthy contexts.
+  links:
+  - https://arxiv.org/abs/2306.07174
+  category: repr_summary_notes
+  source: D
+- name: MemGPT
+  year: 2023
+  type: Paper
+  scope: long
+  key_idea: Introduces virtual memory-style paging to extend LLM context with persistent
+    long-term memory.
+  links:
+  - https://arxiv.org/abs/2310.08560
+  category: repr_hybrid_hierarchical
+  source: D
+- name: RAGAs
+  year: 2023
+  type: Paper
+  scope: short
+  key_idea: Provides reference-free metrics to evaluate retrieval-augmented generation
+    pipelines end-to-end.
+  links:
+  - https://arxiv.org/abs/2309.15217
+  category: repr_vector_retrieval
+  source: D
+- name: 'RET-LLM: read-write memory'
+  year: 2023
+  type: Paper
+  scope: long
+  key_idea: Adds explicit read-write external memory to improve long-context reasoning
+    and factual consistency.
+  links:
+  - https://arxiv.org/abs/2305.14322
+  category: write_update_forget
+  source: D
+- name: Reflexion
+  year: 2023
+  type: Paper
+  scope: short
+  key_idea: Improves agents via verbal self-reflection that updates future decision-making
+    without weight updates.
+  links:
+  - https://arxiv.org/abs/2303.11366
+  category: write_update_forget
+  source: D
+- name: SELF-RAG
+  year: 2023
+  type: Paper
+  scope: short
+  key_idea: Trains models to self-retrieve and self-critique, improving controllability
+    and factual grounding in generation.
+  links:
+  - https://arxiv.org/abs/2310.11511
+  category: repr_vector_retrieval
+  source: D
+- name: Voyager
+  year: 2023
+  type: Paper
+  scope: short
+  key_idea: Builds a lifelong skill library in Minecraft using iterative prompting,
+    memory, and automatic curriculum.
+  links:
+  - https://arxiv.org/abs/2305.16291
+  category: repr_summary_notes
+  source: D
+- name: WebArena
+  year: 2023
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2307.13854
+  category: repr_summary_notes
+  source: A
+- name: BABILong
+  year: 2024
+  type: Benchmark
+  scope: long
+  key_idea: Presents mechanisms for persistent agent memory across tasks, sessions,
+    or long-horizon workflows.
+  links:
+  - https://arxiv.org/pdf/2406.10149
+  category: benchmarks_evaluation
+  source: A
+- name: L-CiteEval
+  year: 2024
+  type: Benchmark
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://arxiv.org/pdf/2410.02115
+  category: benchmarks_evaluation
+  source: A
+- name: LOCOMO
+  year: 2024
+  type: Benchmark
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://aclanthology.org/2024.acl-long.747.pdf
+  category: benchmarks_evaluation
+  source: A
+- name: LongBench V2
+  year: 2024
+  type: Benchmark
+  scope: long
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/pdf/2412.15204
+  category: benchmarks_evaluation
+  source: A
+- name: LongMemEval
+  year: 2024
+  type: Benchmark
+  scope: long
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://arxiv.org/pdf/2410.10813
+  category: benchmarks_evaluation
+  source: A
+- name: MADial-Bench
+  year: 2024
+  type: Benchmark
+  scope: short
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/abs/2409.15240
+  category: benchmarks_evaluation
+  source: A
+- name: RULER
+  year: 2024
+  type: Benchmark
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2404.06654
+  category: benchmarks_evaluation
+  source: A
+- name: MemDaily (MemSim)
+  year: 2024
+  type: Dataset
+  scope: user
+  key_idea: Synthetic daily-life interactions and question-answer pairs generated
+    by a Bayesian simulator for personal assistant memory.
+  links:
+  - https://arxiv.org/pdf/2409.20163
+  category: datasets
+  source: A
+- name: PerLTQA
+  year: 2024
+  type: Dataset
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://aclanthology.org/2024.sighan-1.18.pdf
+  category: datasets
+  source: A
+- name: DialSim
+  year: 2024
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2406.13144
+  category: repr_summary_notes
+  source: A
+- name: HOMER
+  year: 2024
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2404.10308
+  category: repr_summary_notes
+  source: A
+- name: LaMP
+  year: 2024
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://aclanthology.org/2024.acl-long.399.pdf
+  category: repr_summary_notes
+  source: A
+- name: MT-Mind2Web
+  year: 2024
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2402.15057
+  category: repr_summary_notes
+  source: A
+- name: MemoryLLM
+  year: 2024
+  type: Paper
+  scope: long
+  key_idea: Uses dedicated memory tokens and retrieval to maintain long-horizon information
+    across interactions.
+  links:
+  - https://arxiv.org/abs/2402.04624
+  category: repr_summary_notes
+  source: D
+- name: SCBENCH
+  year: 2024
+  type: Paper
+  scope: short
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/abs/2412.10319
+  category: repr_summary_notes
+  source: A
+- name: StreamBench
+  year: 2024
+  type: Paper
+  scope: short
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/pdf/2406.08747
+  category: repr_summary_notes
+  source: A
+- name: MemoryLLM repo
+  year: 2024
+  type: Repo
+  scope: long
+  key_idea: Explicit memory tokens with retrieval-augmented updates.
+  links:
+  - https://github.com/wangyu-ustc/MemoryLLM
+  category: systems_frameworks
+  source: D
+- name: BEAM (Beyond a Million Tokens)
+  year: 2025
+  type: Benchmark
+  scope: long
+  key_idea: Tests conversational memory across dialogues reaching millions of tokens
+    and multiple memory abilities.
+  links:
+  - https://arxiv.org/abs/2510.27246
+  category: benchmarks_evaluation
+  source: curated-2026-12
+- name: HaluMem
+  year: 2025
+  type: Benchmark
+  scope: long
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2511.03506
+  category: benchmarks_evaluation
+  source: A
+- name: LifelongAgentBench
+  year: 2025
+  type: Benchmark
+  scope: long
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/pdf/2505.11942
+  category: benchmarks_evaluation
+  source: A
+- name: LongGenBench
+  year: 2025
+  type: Benchmark
+  scope: long
+  key_idea: Evaluates long-form generation under explicit constraints at 16K and 32K
+    output lengths.
+  links:
+  - https://arxiv.org/pdf/2409.02076
+  category: benchmarks_evaluation
+  source: A
+- name: MemBench
+  year: 2025
+  type: Benchmark
+  scope: long
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://aclanthology.org/2025.findings-acl.989.pdf
+  category: benchmarks_evaluation
+  source: A
+- name: MemoryAgentBench
+  year: 2025
+  type: Benchmark
+  scope: long
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/pdf/2507.05257
+  category: benchmarks_evaluation
+  source: A
+- name: MemoryBench
+  year: 2025
+  type: Benchmark
+  scope: long
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/pdf/2510.17281
+  category: benchmarks_evaluation
+  source: A
+- name: MiniLongBench
+  year: 2025
+  type: Benchmark
+  scope: long
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://aclanthology.org/2025.acl-long.560.pdf
+  category: benchmarks_evaluation
+  source: A
+- name: PREFEVAL
+  year: 2025
+  type: Benchmark
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://arxiv.org/pdf/2502.09597
+  category: benchmarks_evaluation
+  source: A
+- name: PersonaBench
+  year: 2025
+  type: Benchmark
+  scope: short
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://aclanthology.org/2025.findings-acl.49.pdf
+  category: benchmarks_evaluation
+  source: A
+- name: 'A-MEM: Agentic Memory for LLM Agents'
+  year: 2025
+  type: Paper
+  scope: long
+  key_idea: Builds interconnected memory notes with contextual attributes and evolving
+    links.
+  links:
+  - https://arxiv.org/abs/2502.12110
+  category: repr_graph_knowledge
+  source: D
+- name: Hindsight paper
+  year: 2025
+  type: Paper
+  scope: long
+  key_idea: Separates facts, experiences, entity summaries, and beliefs through retain,
+    recall, and reflect operations.
+  links:
+  - https://arxiv.org/abs/2512.12818
+  category: repr_hybrid_hierarchical
+  source: curated-2026-12
 - name: IMPLEXCONV
   year: 2025
   type: Paper
@@ -6,6 +455,87 @@
     persistence, and adaptation.
   links:
   - https://aclanthology.org/2025.emnlp-main.580.pdf
+  category: repr_summary_notes
+  source: A
+- name: 'Knowing What is Missing: Efficient Conversational Memory via Explicit Evidence-Gap
+    Tracking'
+  year: 2025
+  type: Paper
+  scope: long
+  key_idea: Tracks evidence and unresolved gaps to route retrieval, reflection, and
+    answering within compact conversational memory state.
+  links:
+  - https://arxiv.org/abs/2512.20237
+  category: repr_vector_retrieval
+  source: curated-2026-12-14
+- name: LOCCO
+  year: 2025
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://aclanthology.org/2025.findings-acl.1014.pdf
+  category: repr_summary_notes
+  source: A
+- name: MM-Needle
+  year: 2025
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://aclanthology.org/2025.naacl-long.166.pdf
+  category: repr_summary_notes
+  source: A
+- name: Mem0 paper
+  year: 2025
+  type: Paper
+  scope: user
+  key_idea: Extracts and consolidates salient conversational memories with retrieval
+    and an optional graph representation.
+  links:
+  - https://arxiv.org/abs/2504.19413
+  category: repr_vector_retrieval
+  source: curated-2026-12
+- name: MemOS
+  year: 2025
+  type: Paper
+  scope: long
+  key_idea: Introduces an operating-system abstraction for managing multiple memory
+    representations and their lifecycles.
+  links:
+  - https://arxiv.org/abs/2507.03724
+  category: repr_hybrid_hierarchical
+  source: curated-2026-12
+- name: Memory in the Age of AI Agents
+  year: 2025
+  type: Paper
+  scope: long
+  key_idea: Classifies agent memory by representation, function, and dynamics, distinguishing
+    it from RAG and context engineering.
+  links:
+  - https://arxiv.org/abs/2512.13564
+  category: surveys_taxonomies
+  source: curated-2026-12
+- name: Memory-R1
+  year: 2025
+  type: Paper
+  scope: long
+  key_idea: Uses reinforcement learning to train agents to manage and exploit external
+    memories.
+  links:
+  - https://arxiv.org/abs/2508.19828
+  category: write_update_forget
+  source: curated-2026-12
+- name: Minerva
+  year: 2025
+  type: Paper
+  scope: short
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2502.03358
   category: repr_summary_notes
   source: A
 - name: PERSONAMEM
@@ -28,16 +558,6 @@
   - https://www.arxiv.org/pdf/2512.06688
   category: repr_summary_notes
   source: A
-- name: PersonaBench
-  year: 2025
-  type: "Benchmark"
-  scope: short
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://aclanthology.org/2025.findings-acl.49.pdf
-  category: "benchmarks_evaluation"
-  source: A
 - name: PersonaFeedback
   year: 2025
   type: Paper
@@ -47,133 +567,6 @@
   links:
   - https://arxiv.org/pdf/2506.12915
   category: repr_summary_notes
-  source: A
-- name: LaMP
-  year: 2024
-  type: Paper
-  scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://aclanthology.org/2024.acl-long.399.pdf
-  category: repr_summary_notes
-  source: A
-- name: "MemDaily (MemSim)"
-  year: 2024
-  type: "Dataset"
-  scope: "user"
-  key_idea: "Synthetic daily-life interactions and question-answer pairs generated by a Bayesian simulator for personal assistant memory."
-  links:
-  - https://arxiv.org/pdf/2409.20163
-  category: "datasets"
-  source: A
-- name: KnowMe-Bench
-  year: 2026
-  type: "Benchmark"
-  scope: short
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/abs/2601.04745
-  category: "benchmarks_evaluation"
-  source: A
-- name: MemoryAgentBench
-  year: 2025
-  type: "Benchmark"
-  scope: long
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/pdf/2507.05257
-  category: "benchmarks_evaluation"
-  source: A
-- name: LifelongAgentBench
-  year: 2025
-  type: "Benchmark"
-  scope: long
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/pdf/2505.11942
-  category: "benchmarks_evaluation"
-  source: A
-- name: StreamBench
-  year: 2024
-  type: Paper
-  scope: short
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/pdf/2406.08747
-  category: repr_summary_notes
-  source: A
-- name: MemBench
-  year: 2025
-  type: "Benchmark"
-  scope: long
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://aclanthology.org/2025.findings-acl.989.pdf
-  category: "benchmarks_evaluation"
-  source: A
-- name: Minerva
-  year: 2025
-  type: Paper
-  scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://arxiv.org/pdf/2502.03358
-  category: repr_summary_notes
-  source: A
-- name: MemoryBench
-  year: 2025
-  type: "Benchmark"
-  scope: long
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/pdf/2510.17281
-  category: "benchmarks_evaluation"
-  source: A
-- name: LOCCO
-  year: 2025
-  type: Paper
-  scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://aclanthology.org/2025.findings-acl.1014.pdf
-  category: repr_summary_notes
-  source: A
-- name: LongMemEval
-  year: 2024
-  type: Benchmark
-  scope: long
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://arxiv.org/pdf/2410.10813
-  category: benchmarks_evaluation
-  source: A
-- name: LOCOMO
-  year: 2024
-  type: Benchmark
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://aclanthology.org/2024.acl-long.747.pdf
-  category: benchmarks_evaluation
-  source: A
-- name: MADial-Bench
-  year: 2024
-  type: "Benchmark"
-  scope: short
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/abs/2409.15240
-  category: "benchmarks_evaluation"
   source: A
 - name: StoryBench
   year: 2025
@@ -185,181 +578,6 @@
   - https://arxiv.org/pdf/2506.13356
   category: repr_summary_notes
   source: A
-- name: DialSim
-  year: 2024
-  type: Paper
-  scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://arxiv.org/pdf/2406.13144
-  category: repr_summary_notes
-  source: A
-- name: Mem-Gallery
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://arxiv.org/pdf/2601.03515
-  category: repr_summary_notes
-  source: A
-- name: RealMem
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://arxiv.org/pdf/2601.06966
-  category: repr_summary_notes
-  source: A
-- name: CloneMem
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://arxiv.org/pdf/2601.07023
-  category: repr_summary_notes
-  source: A
-- name: PREFEVAL
-  year: 2025
-  type: Benchmark
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://arxiv.org/pdf/2502.09597
-  category: benchmarks_evaluation
-  source: A
-- name: MiniLongBench
-  year: 2025
-  type: "Benchmark"
-  scope: long
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://aclanthology.org/2025.acl-long.560.pdf
-  category: "benchmarks_evaluation"
-  source: A
-- name: LongBench V2
-  year: 2024
-  type: "Benchmark"
-  scope: long
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/pdf/2412.15204
-  category: "benchmarks_evaluation"
-  source: A
-- name: LongBench
-  year: 2023
-  type: "Benchmark"
-  scope: long
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/abs/2308.14508
-  category: "benchmarks_evaluation"
-  source: A
-- name: BABILong
-  year: 2024
-  type: "Benchmark"
-  scope: long
-  key_idea: Presents mechanisms for persistent agent memory across tasks, sessions,
-    or long-horizon workflows.
-  links:
-  - https://arxiv.org/pdf/2406.10149
-  category: "benchmarks_evaluation"
-  source: A
-- name: HotpotQA
-  year: 2018
-  type: Dataset
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://aclanthology.org/D18-1259.pdf
-  category: datasets
-  source: A
-- name: SCBENCH
-  year: 2024
-  type: Paper
-  scope: short
-  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
-    quality, and consistency.
-  links:
-  - https://arxiv.org/abs/2412.10319
-  category: repr_summary_notes
-  source: A
-- name: L-CiteEval
-  year: 2024
-  type: Benchmark
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://arxiv.org/pdf/2410.02115
-  category: benchmarks_evaluation
-  source: A
-- name: HOMER
-  year: 2024
-  type: Paper
-  scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://arxiv.org/pdf/2404.10308
-  category: repr_summary_notes
-  source: A
-- name: RULER
-  year: 2024
-  type: "Benchmark"
-  scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://arxiv.org/pdf/2404.06654
-  category: "benchmarks_evaluation"
-  source: A
-- name: MM-Needle
-  year: 2025
-  type: Paper
-  scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://aclanthology.org/2025.naacl-long.166.pdf
-  category: repr_summary_notes
-  source: A
-- name: LongGenBench
-  year: 2025
-  type: "Benchmark"
-  scope: long
-  key_idea: "Evaluates long-form generation under explicit constraints at 16K and 32K output lengths."
-  links:
-  - https://arxiv.org/pdf/2409.02076
-  category: "benchmarks_evaluation"
-  source: A
-- name: PerLTQA
-  year: 2024
-  type: Dataset
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://aclanthology.org/2024.sighan-1.18.pdf
-  category: datasets
-  source: A
-- name: HaluMem
-  year: 2025
-  type: "Benchmark"
-  scope: long
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
-  links:
-  - https://arxiv.org/pdf/2511.03506
-  category: "benchmarks_evaluation"
-  source: A
 - name: WebChoreArena
   year: 2025
   type: Paper
@@ -370,36 +588,173 @@
   - https://arxiv.org/pdf/2506.01952
   category: repr_summary_notes
   source: A
-- name: MT-Mind2Web
-  year: 2024
+- name: 'Zep: A Temporal Knowledge Graph Architecture for Agent Memory'
+  year: 2025
+  type: Paper
+  scope: long
+  key_idea: Integrates conversation and business data into a temporal graph that preserves
+    evolving relationships.
+  links:
+  - https://arxiv.org/abs/2501.13956
+  category: repr_graph_knowledge
+  source: curated-2026-12
+- name: A-mem
+  year: 2025
+  type: Repo
+  scope: long
+  key_idea: Agentic memory pipeline for write/retrieve decisions.
+  links:
+  - https://github.com/agiresearch/A-mem
+  category: systems_frameworks
+  source: D
+- name: Agent Memory Leaderboard (AML)
+  year: 2026
+  type: Benchmark
+  scope: long
+  key_idea: Provides a shared evaluation platform with textual, coding, and multimodal
+    agent memory tracks.
+  links:
+  - https://github.com/AML-memory/agent-memory-leaderboard
+  category: benchmarks_evaluation
+  source: curated-2026-12
+- name: KnowMe-Bench
+  year: 2026
+  type: Benchmark
+  scope: short
+  key_idea: Defines evaluation settings and metrics for long-horizon memory, retrieval
+    quality, and consistency.
+  links:
+  - https://arxiv.org/abs/2601.04745
+  category: benchmarks_evaluation
+  source: A
+- name: LongMemEval-V2
+  year: 2026
+  type: Benchmark
+  scope: long
+  key_idea: Evaluates whether agents can accumulate practical experience in customized
+    environments over long trajectories.
+  links:
+  - https://arxiv.org/abs/2605.12493
+  category: benchmarks_evaluation
+  source: curated-2026-12
+- name: 'Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not
+    Check It'
+  year: 2026
+  type: Benchmark
+  scope: long
+  key_idea: Uses controlled vendor onboarding tasks to isolate state preservation
+    failures from failures to verify stored state.
+  links:
+  - https://arxiv.org/abs/2612.11030
+  category: benchmarks_evaluation
+  source: curated-2026-12-14
+- name: ATM-Bench
+  year: 2026
   type: Paper
   scope: short
+  key_idea: Auto-added from curated seed lists; verify and refine notes.
+  links:
+  - https://arxiv.org/pdf/2603.01990
+  category: repr_summary_notes
+  source: A
+- name: AgeMem
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Learns unified short-term and long-term memory management through explicit
+    tool actions.
+  links:
+  - https://arxiv.org/abs/2601.01885
+  category: write_update_forget
+  source: curated-2026-12
+- name: 'Agent Zero Memory: Provenance-Aware Long-Term Memory for LLM Agents'
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Combines episodic timelines, entity graphs, and citation-grounded hierarchical
+    documents with routed retrieval.
+  links:
+  - https://arxiv.org/abs/2608.29606
+  category: repr_hybrid_hierarchical
+  source: curated-2026-12-14
+- name: 'At the Edge of Medical Understanding: Benchmark for Prediction and Insight
+    Generation on Anomalous Cases'
+  year: 2026
+  type: Paper
+  scope: short
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41419v1
+  category: repr_summary_notes
+  source: arxiv
+- name: CloneMem
+  year: 2026
+  type: Paper
+  scope: long
   key_idea: Investigates memory-aware modeling to improve long-context reasoning,
     persistence, and adaptation.
   links:
-  - https://arxiv.org/pdf/2402.15057
+  - https://arxiv.org/pdf/2601.07023
   category: repr_summary_notes
   source: A
-- name: WebShop
-  year: 2022
+- name: 'Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM
+    Agent Harnesses'
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41392v1
+  category: repr_summary_notes
+  source: arxiv
+- name: 'DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia
+    Caregiver Support'
+  year: 2026
   type: Paper
   scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
   links:
-  - https://arxiv.org/pdf/2207.01206
+  - http://arxiv.org/abs/2612.41338v1
   category: repr_summary_notes
-  source: A
-- name: WebArena
-  year: 2023
+  source: arxiv
+- name: Evaluating LLMs on Formal Models Coursework
+  year: 2026
   type: Paper
   scope: short
-  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
-    persistence, and adaptation.
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
   links:
-  - https://arxiv.org/pdf/2307.13854
+  - http://arxiv.org/abs/2612.41375v1
   category: repr_summary_notes
-  source: A
+  source: arxiv
+- name: EverMemOS
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Converts dialogue streams into episodic memory cells and organizes them
+    for long-horizon reasoning.
+  links:
+  - https://arxiv.org/abs/2601.02163
+  category: repr_hybrid_hierarchical
+  source: curated-2026-12
+- name: Finite Groups have no Nontrivial Periodic Automorphism Towers
+  year: 2026
+  type: Paper
+  scope: short
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41406v1
+  category: repr_summary_notes
+  source: arxiv
+- name: From Storage to Experience
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Organizes agent memory evolution into storage, reflection, and abstraction
+    of experience.
+  links:
+  - https://aclanthology.org/2026.findings-acl.2069/
+  category: surveys_taxonomies
+  source: curated-2026-12
 - name: 'Graph-based Agent Memory: Taxonomy, Techniques, and Applications'
   year: 2026
   type: Paper
@@ -410,223 +765,213 @@
   - https://arxiv.org/pdf/2602.05665
   category: surveys_taxonomies
   source: C
-- name: MemGPT
-  year: 2023
+- name: 'GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents'
+  year: 2026
   type: Paper
   scope: long
-  key_idea: Introduces virtual memory-style paging to extend LLM context with persistent
-    long-term memory.
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
   links:
-  - https://arxiv.org/abs/2310.08560
-  category: "repr_hybrid_hierarchical"
-  source: D
-- name: Letta (formerly MemGPT)
-  year: Unknown
-  type: Repo
-  scope: long
-  key_idea: Virtual context paging for persistent agent memory.
-  links:
-  - https://github.com/letta-ai/letta
-  category: systems_frameworks
-  source: D
-- name: 'A-MEM: Agentic Memory for LLM Agents'
-  year: 2025
-  type: Paper
-  scope: long
-  key_idea: "Builds interconnected memory notes with contextual attributes and evolving links."
-  links:
-  - https://arxiv.org/abs/2502.12110
-  category: "repr_graph_knowledge"
-  source: D
-- name: A-mem
-  year: 2025
-  type: Repo
-  scope: long
-  key_idea: Agentic memory pipeline for write/retrieve decisions.
-  links:
-  - https://github.com/agiresearch/A-mem
-  category: "systems_frameworks"
-  source: D
-- name: 'RET-LLM: read-write memory'
-  year: 2023
-  type: Paper
-  scope: long
-  key_idea: Adds explicit read-write external memory to improve long-context reasoning
-    and factual consistency.
-  links:
-  - https://arxiv.org/abs/2305.14322
-  category: write_update_forget
-  source: D
-- name: MemoryLLM
-  year: 2024
-  type: Paper
-  scope: long
-  key_idea: Uses dedicated memory tokens and retrieval to maintain long-horizon information
-    across interactions.
-  links:
-  - https://arxiv.org/abs/2402.04624
+  - http://arxiv.org/abs/2612.41320v1
   category: repr_summary_notes
-  source: D
-- name: MemoryLLM repo
-  year: 2024
-  type: Repo
-  scope: long
-  key_idea: Explicit memory tokens with retrieval-augmented updates.
-  links:
-  - https://github.com/wangyu-ustc/MemoryLLM
-  category: "systems_frameworks"
-  source: D
-- name: Generative Agents
-  year: 2023
+  source: arxiv
+- name: 'Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory
+    Agents'
+  year: 2026
   type: Paper
   scope: long
-  key_idea: Combines observation, reflection, and planning to simulate believable
-    long-term agent behavior.
+  key_idea: Compares memory substrates across agent tasks, revealing retrieval, scalability,
+    and efficiency trade-offs.
   links:
-  - https://arxiv.org/abs/2304.03442
-  category: repr_summary_notes
-  source: D
-- name: Recurrent Memory Transformer
-  year: 2022
-  type: Paper
-  scope: long
-  key_idea: Maintains recurrent memory states across segments to scale sequence modeling
-    beyond fixed windows.
-  links:
-  - https://arxiv.org/abs/2207.06881
-  category: repr_summary_notes
-  source: D
-- name: Reflexion
-  year: 2023
-  type: Paper
-  scope: short
-  key_idea: Improves agents via verbal self-reflection that updates future decision-making
-    without weight updates.
-  links:
-  - https://arxiv.org/abs/2303.11366
-  category: write_update_forget
-  source: D
-- name: Voyager
-  year: 2023
-  type: Paper
-  scope: short
-  key_idea: Builds a lifelong skill library in Minecraft using iterative prompting,
-    memory, and automatic curriculum.
-  links:
-  - https://arxiv.org/abs/2305.16291
-  category: repr_summary_notes
-  source: D
-- name: LongMem
-  year: 2023
-  type: Paper
-  scope: long
-  key_idea: Enhances transformers with long-term memory modules for better extrapolation
-    to lengthy contexts.
-  links:
-  - https://arxiv.org/abs/2306.07174
-  category: repr_summary_notes
-  source: D
-- name: SELF-RAG
-  year: 2023
-  type: Paper
-  scope: short
-  key_idea: Trains models to self-retrieve and self-critique, improving controllability
-    and factual grounding in generation.
-  links:
-  - https://arxiv.org/abs/2310.11511
-  category: repr_vector_retrieval
-  source: D
-- name: RAGAs
-  year: 2023
-  type: Paper
-  scope: short
-  key_idea: Provides reference-free metrics to evaluate retrieval-augmented generation
-    pipelines end-to-end.
-  links:
-  - https://arxiv.org/abs/2309.15217
-  category: repr_vector_retrieval
-  source: D
-- name: Mem0
-  year: Unknown
-  type: Repo
-  scope: "user"
-  key_idea: "Memory layer for extracting, storing, and retrieving user and agent memories."
-  links:
-  - https://github.com/mem0ai/mem0
-  category: systems_frameworks
-  source: D
-- name: LangGraph
-  year: Unknown
-  type: Repo
-  scope: long
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://github.com/langchain-ai/langgraph
-  category: systems_frameworks
-  source: D
-- name: LlamaIndex
-  year: Unknown
-  type: Repo
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://github.com/run-llama/llama_index
-  category: systems_frameworks
-  source: D
-- name: Haystack
-  year: Unknown
-  type: Repo
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://github.com/deepset-ai/haystack
-  category: systems_frameworks
-  source: D
-- name: Zep
-  year: Unknown
-  type: Repo
-  scope: "long"
-  key_idea: "Persistent agent memory service backed by a temporal knowledge graph."
-  links:
-  - https://github.com/getzep/zep
-  category: systems_frameworks
-  source: D
-- name: BEIR
-  year: 2021
-  type: Benchmark
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
-  links:
-  - https://arxiv.org/abs/2104.08663
+  - https://arxiv.org/abs/2608.15008
   category: benchmarks_evaluation
-  source: D
-- name: MTEB
-  year: 2022
-  type: Benchmark
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  source: curated-2026-12-14
+- name: Learning to Remember
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Surveys nonparametric and parametric memory plus agent evolution across
+    the memory lifecycle.
   links:
-  - https://arxiv.org/abs/2210.07316
-  category: benchmarks_evaluation
-  source: D
-- name: MuSiQue
-  year: 2021
-  type: Dataset
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  - https://arxiv.org/abs/2610.35089
+  category: surveys_taxonomies
+  source: curated-2026-12
+- name: Long-Term Agent Memory through Complementary Curation and Consolidation
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Combines episodic and relational memory with consolidation for long-horizon
+    dialogue.
   links:
-  - https://arxiv.org/abs/2108.00573
-  category: datasets
-  source: D
-- name: QuALITY
-  year: 2021
-  type: Dataset
-  scope: short
-  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  - https://arxiv.org/abs/2610.39790
+  category: repr_hybrid_hierarchical
+  source: curated-2026-12
+- name: 'Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic
+    Reasoning'
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
   links:
-  - https://arxiv.org/abs/2112.08608
-  category: datasets
-  source: D
+  - http://arxiv.org/abs/2612.41429v1
+  category: repr_summary_notes
+  source: arxiv
+- name: MEMOIR
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Screens memory merges for evidence preservation and revises retrieval
+    priorities using answer attribution.
+  links:
+  - https://arxiv.org/abs/2611.07631
+  category: write_update_forget
+  source: curated-2026-12
+- name: MMMem
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Consolidates source-linked text, image, and document evidence into reusable
+    task-specific multimodal experience.
+  links:
+  - https://arxiv.org/abs/2611.30287
+  category: repr_hybrid_hierarchical
+  source: curated-2026-12
+- name: Mem-Gallery
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2601.03515
+  category: repr_summary_notes
+  source: A
+- name: MemRefine
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Uses an LLM judge to merge, delete, or preserve memories under a fixed
+    storage budget.
+  links:
+  - https://arxiv.org/abs/2606.13177
+  category: write_update_forget
+  source: curated-2026-12
+- name: 'Memory as a Controlled Process: Learned Adaptive Memory Management for LLM
+    Agents'
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Learns backend-agnostic memory retrieval and consolidation policies online
+    using contextual bandits and task feedback.
+  links:
+  - https://arxiv.org/abs/2607.13591
+  category: write_update_forget
+  source: curated-2026-12-14
+- name: Memory for Autonomous LLM Agents
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Reviews agent memory mechanisms, evaluation, and engineering trade-offs
+    across the write, manage, and read lifecycle.
+  links:
+  - https://arxiv.org/abs/2603.07670
+  category: surveys_taxonomies
+  source: curated-2026-12
+- name: 'NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU
+    Stacks at Scale'
+  year: 2026
+  type: Paper
+  scope: short
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41332v1
+  category: repr_summary_notes
+  source: arxiv
+- name: 'RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents'
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41351v1
+  category: repr_summary_notes
+  source: arxiv
+- name: 'Ramulus: A Multi-Agent System for Sustained Research, from First Idea to
+    Closure'
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41434v1
+  category: systems_frameworks
+  source: arxiv
+- name: RealMem
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Investigates memory-aware modeling to improve long-context reasoning,
+    persistence, and adaptation.
+  links:
+  - https://arxiv.org/pdf/2601.06966
+  category: repr_summary_notes
+  source: A
+- name: 'Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations
+    to World-State Abstractions'
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41456v1
+  category: repr_graph_knowledge
+  source: arxiv
+- name: 'Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots'
+  year: 2026
+  type: Paper
+  scope: short
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41437v1
+  category: repr_summary_notes
+  source: arxiv
+- name: Strongly Language-Centric Causal World Models
+  year: 2026
+  type: Paper
+  scope: short
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41443v1
+  category: repr_summary_notes
+  source: arxiv
+- name: The Epistemics of Agent Memory
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Studies consolidation decisions and evaluates when experience should be
+    abstracted under token constraints.
+  links:
+  - https://arxiv.org/abs/2609.33013
+  category: write_update_forget
+  source: curated-2026-12
+- name: When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention
+    Under Stale State
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41316v1
+  category: repr_summary_notes
+  source: arxiv
+- name: 'WorldShop: Training-Free Scene Editing for Interactive World Models'
+  year: 2026
+  type: Paper
+  scope: short
+  key_idea: Recent arXiv memory-related paper; note to be curated by maintainers.
+  links:
+  - http://arxiv.org/abs/2612.41450v1
+  category: repr_summary_notes
+  source: arxiv
 - name: Natural Questions
   year: Unknown
   type: Dataset
@@ -645,264 +990,149 @@
   - http://nlp.cs.washington.edu/triviaqa/
   category: datasets
   source: D
-- name: "Memory in the Age of AI Agents"
-  year: 2025
+- name: Interactive Proof
+  year: Unknown
   type: Paper
-  scope: long
-  key_idea: "Classifies agent memory by representation, function, and dynamics, distinguishing it from RAG and context engineering."
+  scope: short
+  key_idea: Auto-added from curated seed lists; verify and refine notes.
   links:
-  - https://arxiv.org/abs/2512.13564
-  category: surveys_taxonomies
-  source: curated-2026-12
-- name: "Memory for Autonomous LLM Agents"
-  year: 2026
+  - https://strangeadvancedmarketing.github.io/Adam/showcase/ai-amnesia-solved.html
+  category: repr_summary_notes
+  source: A
+- name: Live Demo
+  year: Unknown
   type: Paper
-  scope: long
-  key_idea: "Reviews agent memory mechanisms, evaluation, and engineering trade-offs across the write, manage, and read lifecycle."
+  scope: short
+  key_idea: Auto-added from curated seed lists; verify and refine notes.
   links:
-  - https://arxiv.org/abs/2603.07670
-  category: surveys_taxonomies
-  source: curated-2026-12
-- name: "From Storage to Experience"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Organizes agent memory evolution into storage, reflection, and abstraction of experience."
+  - https://strangeadvancedmarketing.github.io/Adam/
+  category: repr_summary_notes
+  source: A
+- name: Docs & benchmarks
+  year: Unknown
+  type: Repo
+  scope: short
+  key_idea: Auto-added from curated seed lists; verify and refine notes.
   links:
-  - https://aclanthology.org/2026.findings-acl.2069/
-  category: surveys_taxonomies
-  source: curated-2026-12
-- name: "Learning to Remember"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Surveys nonparametric and parametric memory plus agent evolution across the memory lifecycle."
-  links:
-  - https://arxiv.org/abs/2610.35089
-  category: surveys_taxonomies
-  source: curated-2026-12
-- name: "Mem0 paper"
-  year: 2025
-  type: Paper
-  scope: user
-  key_idea: "Extracts and consolidates salient conversational memories with retrieval and an optional graph representation."
-  links:
-  - https://arxiv.org/abs/2504.19413
-  category: repr_vector_retrieval
-  source: curated-2026-12
-- name: "Zep: A Temporal Knowledge Graph Architecture for Agent Memory"
-  year: 2025
-  type: Paper
-  scope: long
-  key_idea: "Integrates conversation and business data into a temporal graph that preserves evolving relationships."
-  links:
-  - https://arxiv.org/abs/2501.13956
-  category: repr_graph_knowledge
-  source: curated-2026-12
-- name: "Graphiti"
+  - https://github.com/jaylfc/taosmd/blob/master/docs/benchmarks.md
+  category: repr_summary_notes
+  source: A
+- name: EverOS (formerly EverMemOS)
   year: Unknown
   type: Repo
   scope: long
-  key_idea: "Builds continuously updated temporal knowledge graphs for agent memory."
-  links:
-  - https://github.com/getzep/graphiti
-  category: repr_graph_knowledge
-  source: curated-2026-12
-- name: "MemOS"
-  year: 2025
-  type: Paper
-  scope: long
-  key_idea: "Introduces an operating-system abstraction for managing multiple memory representations and their lifecycles."
-  links:
-  - https://arxiv.org/abs/2507.03724
-  category: repr_hybrid_hierarchical
-  source: curated-2026-12
-- name: "MemOS repo"
-  year: Unknown
-  type: Repo
-  scope: long
-  key_idea: "Implements persistent memory, hybrid retrieval, and reuse of task skills."
-  links:
-  - https://github.com/MemTensor/MemOS
-  category: systems_frameworks
-  source: curated-2026-12
-- name: "EverMemOS"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Converts dialogue streams into episodic memory cells and organizes them for long-horizon reasoning."
-  links:
-  - https://arxiv.org/abs/2601.02163
-  category: repr_hybrid_hierarchical
-  source: curated-2026-12
-- name: "EverOS (formerly EverMemOS)"
-  year: Unknown
-  type: Repo
-  scope: long
-  key_idea: "Provides a portable local-first memory layer shared across agents and applications."
+  key_idea: Provides a portable local-first memory layer shared across agents and
+    applications.
   links:
   - https://github.com/EverMind-AI/EverOS
   category: systems_frameworks
   source: curated-2026-12
-- name: "Hindsight paper"
-  year: 2025
-  type: Paper
-  scope: long
-  key_idea: "Separates facts, experiences, entity summaries, and beliefs through retain, recall, and reflect operations."
+- name: GitHub
+  year: Unknown
+  type: Repo
+  scope: short
+  key_idea: Auto-added from curated seed lists; verify and refine notes.
   links:
-  - https://arxiv.org/abs/2512.12818
-  category: repr_hybrid_hierarchical
-  source: curated-2026-12
-- name: "Hindsight"
+  - https://github.com/strangeadvancedmarketing/Adam
+  category: repr_summary_notes
+  source: A
+- name: Graphiti
   year: Unknown
   type: Repo
   scope: long
-  key_idea: "Implements structured agent memory with retention, retrieval, and reflection."
+  key_idea: Builds continuously updated temporal knowledge graphs for agent memory.
+  links:
+  - https://github.com/getzep/graphiti
+  category: repr_graph_knowledge
+  source: curated-2026-12
+- name: Haystack
+  year: Unknown
+  type: Repo
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://github.com/deepset-ai/haystack
+  category: systems_frameworks
+  source: D
+- name: Hindsight
+  year: Unknown
+  type: Repo
+  scope: long
+  key_idea: Implements structured agent memory with retention, retrieval, and reflection.
   links:
   - https://github.com/hindsightai/hindsight
   category: systems_frameworks
   source: curated-2026-12
-- name: "Memory-R1"
-  year: 2025
-  type: Paper
-  scope: long
-  key_idea: "Uses reinforcement learning to train agents to manage and exploit external memories."
-  links:
-  - https://arxiv.org/abs/2508.19828
-  category: write_update_forget
-  source: curated-2026-12
-- name: "AgeMem"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Learns unified short-term and long-term memory management through explicit tool actions."
-  links:
-  - https://arxiv.org/abs/2601.01885
-  category: write_update_forget
-  source: curated-2026-12
-- name: "MemRefine"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Uses an LLM judge to merge, delete, or preserve memories under a fixed storage budget."
-  links:
-  - https://arxiv.org/abs/2606.13177
-  category: write_update_forget
-  source: curated-2026-12
-- name: "The Epistemics of Agent Memory"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Studies consolidation decisions and evaluates when experience should be abstracted under token constraints."
-  links:
-  - https://arxiv.org/abs/2609.33013
-  category: write_update_forget
-  source: curated-2026-12
-- name: "Long-Term Agent Memory through Complementary Curation and Consolidation"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Combines episodic and relational memory with consolidation for long-horizon dialogue."
-  links:
-  - https://arxiv.org/abs/2610.39790
-  category: repr_hybrid_hierarchical
-  source: curated-2026-12
-- name: "MEMOIR"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Screens memory merges for evidence preservation and revises retrieval priorities using answer attribution."
-  links:
-  - https://arxiv.org/abs/2611.07631
-  category: write_update_forget
-  source: curated-2026-12
-- name: "MMMem"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Consolidates source-linked text, image, and document evidence into reusable task-specific multimodal experience."
-  links:
-  - https://arxiv.org/abs/2611.30287
-  category: repr_hybrid_hierarchical
-  source: curated-2026-12
-- name: "BEAM (Beyond a Million Tokens)"
-  year: 2025
-  type: Benchmark
-  scope: long
-  key_idea: "Tests conversational memory across dialogues reaching millions of tokens and multiple memory abilities."
-  links:
-  - https://arxiv.org/abs/2510.27246
-  category: benchmarks_evaluation
-  source: curated-2026-12
-- name: "LongMemEval-V2"
-  year: 2026
-  type: Benchmark
-  scope: long
-  key_idea: "Evaluates whether agents can accumulate practical experience in customized environments over long trajectories."
-  links:
-  - https://arxiv.org/abs/2605.12493
-  category: benchmarks_evaluation
-  source: curated-2026-12
-- name: "MemEval"
+- name: LangGraph
   year: Unknown
   type: Repo
   scope: long
-  key_idea: "Provides a common harness for evaluating memory systems on LoCoMo and LongMemEval."
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://github.com/langchain-ai/langgraph
+  category: systems_frameworks
+  source: D
+- name: Letta (formerly MemGPT)
+  year: Unknown
+  type: Repo
+  scope: long
+  key_idea: Virtual context paging for persistent agent memory.
+  links:
+  - https://github.com/letta-ai/letta
+  category: systems_frameworks
+  source: D
+- name: LlamaIndex
+  year: Unknown
+  type: Repo
+  scope: short
+  key_idea: Seed-curated memory resource for LLM/agent memory workflows.
+  links:
+  - https://github.com/run-llama/llama_index
+  category: systems_frameworks
+  source: D
+- name: LoCoMo study
+  year: Unknown
+  type: Repo
+  scope: short
+  key_idea: Auto-added from curated seed lists; verify and refine notes.
+  links:
+  - https://github.com/pinto-notes/memory-study
+  category: repr_summary_notes
+  source: B
+- name: Mem0
+  year: Unknown
+  type: Repo
+  scope: user
+  key_idea: Memory layer for extracting, storing, and retrieving user and agent memories.
+  links:
+  - https://github.com/mem0ai/mem0
+  category: systems_frameworks
+  source: D
+- name: MemEval
+  year: Unknown
+  type: Repo
+  scope: long
+  key_idea: Provides a common harness for evaluating memory systems on LoCoMo and
+    LongMemEval.
   links:
   - https://github.com/ProsusAI/MemEval
   category: benchmarks_evaluation
   source: curated-2026-12
-- name: "Agent Memory Leaderboard (AML)"
-  year: 2026
-  type: Benchmark
+- name: MemOS repo
+  year: Unknown
+  type: Repo
   scope: long
-  key_idea: "Provides a shared evaluation platform with textual, coding, and multimodal agent memory tracks."
+  key_idea: Implements persistent memory, hybrid retrieval, and reuse of task skills.
   links:
-  - https://github.com/AML-memory/agent-memory-leaderboard
-  category: benchmarks_evaluation
+  - https://github.com/MemTensor/MemOS
+  category: systems_frameworks
   source: curated-2026-12
-- name: "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It"
-  year: 2026
-  type: Benchmark
+- name: Zep
+  year: Unknown
+  type: Repo
   scope: long
-  key_idea: "Uses controlled vendor onboarding tasks to isolate state preservation failures from failures to verify stored state."
+  key_idea: Persistent agent memory service backed by a temporal knowledge graph.
   links:
-  - https://arxiv.org/abs/2612.11030
-  category: benchmarks_evaluation
-  source: curated-2026-12-14
-- name: "Knowing What is Missing: Efficient Conversational Memory via Explicit Evidence-Gap Tracking"
-  year: 2025
-  type: Paper
-  scope: long
-  key_idea: "Tracks evidence and unresolved gaps to route retrieval, reflection, and answering within compact conversational memory state."
-  links:
-  - https://arxiv.org/abs/2512.20237
-  category: repr_vector_retrieval
-  source: curated-2026-12-14
-- name: "Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Compares memory substrates across agent tasks, revealing retrieval, scalability, and efficiency trade-offs."
-  links:
-  - https://arxiv.org/abs/2608.15008
-  category: benchmarks_evaluation
-  source: curated-2026-12-14
-- name: "Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Learns backend-agnostic memory retrieval and consolidation policies online using contextual bandits and task feedback."
-  links:
-  - https://arxiv.org/abs/2607.13591
-  category: write_update_forget
-  source: curated-2026-12-14
-- name: "Agent Zero Memory: Provenance-Aware Long-Term Memory for LLM Agents"
-  year: 2026
-  type: Paper
-  scope: long
-  key_idea: "Combines episodic timelines, entity graphs, and citation-grounded hierarchical documents with routed retrieval."
-  links:
-  - https://arxiv.org/abs/2608.29606
-  category: repr_hybrid_hierarchical
-  source: curated-2026-12-14
+  - https://github.com/getzep/zep
+  category: systems_frameworks
+  source: D
