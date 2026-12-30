@@ -1,13 +1,53 @@
-# awesome-llm-memory
+<div align="center">
 
-[![CI](https://github.com/chenhuiyu/awesome-llm-memory/actions/workflows/auto-update.yml/badge.svg)](https://github.com/chenhuiyu/awesome-llm-memory/actions/workflows/auto-update.yml) [![License](https://img.shields.io/github/license/chenhuiyu/awesome-llm-memory)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/awesome-llm-memory)](https://github.com/chenhuiyu/awesome-llm-memory/commits) [![Stars](https://img.shields.io/github/stars/chenhuiyu/awesome-llm-memory?style=flat)](https://github.com/chenhuiyu/awesome-llm-memory/stargazers)
+# 🧠 Awesome LLM Memory
 
-> Curated resources for LLM/Agent memory: papers, repos, benchmarks, and datasets.
+### Your agent forgets. This list helps it remember — correctly.
 
-**Last updated: 2026-12-14**
-**Stats:** 96 entries · Paper 52 · Repo 13 · Benchmark 24 · Dataset 7
+A curated map of **LLM & agent memory**: **96 papers, frameworks, benchmarks and datasets**, organized by the memory problem you're solving — representations, writing & forgetting, evaluation — not just dumped in a pile.
 
-English | [中文](./README.zh-CN.md)
+[![Stars](https://img.shields.io/github/stars/chenhuiyu/awesome-llm-memory?style=social)](https://github.com/chenhuiyu/awesome-llm-memory/stargazers)
+[![Forks](https://img.shields.io/github/forks/chenhuiyu/awesome-llm-memory?style=social)](https://github.com/chenhuiyu/awesome-llm-memory/network/members)
+[![License](https://img.shields.io/github/license/chenhuiyu/awesome-llm-memory)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/awesome-llm-memory)](https://github.com/chenhuiyu/awesome-llm-memory/commits)
+[![CI](https://github.com/chenhuiyu/awesome-llm-memory/actions/workflows/auto-update.yml/badge.svg)](https://github.com/chenhuiyu/awesome-llm-memory/actions/workflows/auto-update.yml)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+[Why bookmark this](#why-bookmark-this-list) · [Table of Contents](#table-of-contents) · [Starter Paths](#0-starter-paths-researcher--builder--product) · [中文版](./README.zh-CN.md) · [Contributing](CONTRIBUTING.md)
+
+**Last updated: 2026-12-30** · **Stats:** 96 entries · Paper 52 · Repo 13 · Benchmark 24 · Dataset 7
+
+</div>
+
+> ⭐ **Star this repo if it saves you a week of paper-hunting.** Stars help other agent builders find it — and they're the signal to keep the daily updates coming.
+
+## Why bookmark this list?
+
+- 🗺️ **Organized by problem, not by hype** — summary / vector / graph / hybrid representations, writing, updating and forgetting, each in its own section with the key idea in one line.
+- 🏗️ **Real systems, not only papers** — Mem0, Letta (MemGPT), Zep / Graphiti, A-mem, MemOS, Hindsight and more, side by side with the research behind them.
+- 🧪 **Evaluation included** — 24 benchmarks and 7 datasets (LongMemEval, LOCOMO, BEAM, MemoryAgentBench…) so you can prove memory works instead of only demoing it.
+- 🚀 **Starter paths for three audiences** — researcher, builder and product reading routes in [docs/starter-paths.md](docs/starter-paths.md), plus a [taxonomy](docs/taxonomy.md) to place any new paper in minutes.
+- 🔄 **Kept fresh automatically** — a daily arXiv + seed-list scan regenerates the entries and opens an update PR, so the list doesn't rot.
+- 🌏 **Bilingual** — a full [中文版](./README.zh-CN.md) alongside the English original.
+
+## Table of Contents
+
+- [Why bookmark this list?](#why-bookmark-this-list)
+- [Choose a memory problem](#choose-a-memory-problem)
+- [0. Starter Paths (Researcher / Builder / Product)](#0-starter-paths-researcher--builder--product)
+- [1. Surveys & Taxonomies](#1-surveys--taxonomies) — 5 entries
+- [2. Systems & Frameworks](#2-systems--frameworks-stateful-agents--memory-managers) — 11 entries
+- [3. Memory Representations — summary/notes](#3-memory-representations--summarynotes) — 25 entries
+- [4. Memory Representations — vector / retrieval memory](#4-memory-representations--vector--retrieval-memory) — 4 entries
+- [5. Memory Representations — graph / knowledge memory](#5-memory-representations--graph--knowledge-memory) — 3 entries
+- [6. Memory Representations — hybrid / hierarchical](#6-memory-representations--hybrid--hierarchical) — 7 entries
+- [7. Writing / Updating / Forgetting](#7-writing--updating--forgetting) — 8 entries
+- [8. Benchmarks & Evaluation](#8-benchmarks--evaluation) — 26 entries
+- [9. Datasets](#9-datasets) — 7 entries
+- [10. Related Awesome Lists](#10-related-awesome-lists)
+- [FAQ](#faq)
+- [Contributing](#contributing)
+- [Star History](#star-history)
 
 ## Choose a memory problem
 
@@ -155,12 +195,17 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 | [TriviaQA](http://nlp.cs.washington.edu/triviaqa/) | Unknown | Dataset | short | Seed-curated memory resource for LLM/agent memory workflows. |
 
 ## 10. Related Awesome Lists
-| Name | Year | Type | Memory Scope | Key Idea |
-|---|---:|---|---|---|
+_No entries yet — know a related awesome list? [Contributions welcome](CONTRIBUTING.md)._
 
 ## FAQ
+- **How is this different from a RAG list?** RAG retrieves documents; memory decides what to write, update, forget and recall across sessions. Retrieval is one section here, not the whole story.
+- **How often is it updated?** Daily — an automated arXiv + seed-list scan regenerates the entries and opens a PR (see the CI badge at the top).
 - **Does this list guarantee quality or safety?** No. This is best-effort curation and is continuously improved.
 - **How to add entries?** Follow [CONTRIBUTING.md](CONTRIBUTING.md) and open a PR.
 
 ## Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md)
+See [CONTRIBUTING.md](CONTRIBUTING.md). Missing a paper, framework or benchmark? PRs are welcome — one entry, one line, key idea included.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=chenhuiyu/awesome-llm-memory&type=Date)](https://star-history.com/#chenhuiyu/awesome-llm-memory&Date)
