@@ -9,6 +9,16 @@
 
 English | [中文](./README.zh-CN.md)
 
+## Choose a memory problem
+
+| Observed failure | Start with | Check on a held-out conversation |
+| --- | --- | --- |
+| A correction leaves the old fact active | [Updates and forgetting](#7-writing--updating--forgetting) | Ask again after correcting a preference |
+| A retrieval hit comes from the wrong session | [Benchmarks](#8-benchmarks--evaluation) | Repeat names across unrelated conversations |
+| The system cannot explain where a fact came from | [Datasets](#9-datasets) | Keep the source turn with each gold answer |
+
+For an implementation exercise, follow a repeated ticket through [Support Memory](https://github.com/chenhuiyu/support-memory) and compare the original evidence with the reused answer.
+
 ## 0. Starter Paths (Researcher / Builder / Product)
 - See [docs/starter-paths.md](docs/starter-paths.md)
 
