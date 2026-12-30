@@ -1,5 +1,7 @@
 # awesome-llm-memory
 
+[![CI](https://github.com/chenhuiyu/awesome-llm-memory/actions/workflows/auto-update.yml/badge.svg)](https://github.com/chenhuiyu/awesome-llm-memory/actions/workflows/auto-update.yml) [![License](https://img.shields.io/github/license/chenhuiyu/awesome-llm-memory)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/awesome-llm-memory)](https://github.com/chenhuiyu/awesome-llm-memory/commits) [![Stars](https://img.shields.io/github/stars/chenhuiyu/awesome-llm-memory?style=flat)](https://github.com/chenhuiyu/awesome-llm-memory/stargazers)
+
 > Curated resources for LLM/Agent memory: papers, repos, benchmarks, and datasets.
 
 **Last updated: 2026-12-14**
