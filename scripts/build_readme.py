@@ -52,9 +52,16 @@ def table_header(lang="en"):
     ]
 
 
-def row(e):
+def row(e, lang="en"):
     link = e["links"][0]
-    return f"| [{e['name']}]({link}) | {e['year']} | {e['type']} | {e['scope']} | {e['key_idea']} |"
+    idea = e.get("key_idea_zh") if lang == "zh" and e.get("key_idea_zh") else e["key_idea"]
+    idea = str(idea).replace("|", "\\|").replace("\n", " ")
+    return f"| [{e['name']}]({link}) | {e['year']} | {e['type']} | {e['scope']} | {idea} |"
+
+
+COMPARISON_EN = "## Memory systems compared (checked 2026-12-31)\n\n> Stars and licenses were read from each project's GitHub repo / LICENSE file on 2026-12-31. Benchmark scores are **vendor self-reported** unless noted, with different answer/judge models and harnesses — treat cross-vendor gaps as marketing-grade, not a controlled ranking (see the Mem0 ↔ Zep LoCoMo dispute). Sources: project READMEs/papers and the 2026-12-29 comparison at aiagentmemory.org.\n\n| System | Storage | Update / forgetting | Published benchmark (self-reported) | License | GitHub stars (2026-12-31) |\n|---|---|---|---|---|---:|\n| [Mem0](https://github.com/mem0ai/mem0) | Vector store (+ graph/KV on platform), user/session/agent scopes | LLM extraction with ADD/UPDATE/DELETE/NOOP reconciliation; delete API, no automatic decay by default | LoCoMo 92.5, LongMemEval 94.4, BEAM-1M 64.1 (Mem0 README/research page) | Apache-2.0 | 71,173 |\n| [Letta](https://github.com/letta-ai/letta) (ex-MemGPT) | Tiered: core (in-context blocks) / recall (message history) / archival (vector search), Postgres or SQLite | Agent self-edits memory via tools; context compaction/summarization; archival is append-and-search | LoCoMo 74.0 with a plain filesystem agent, gpt-4o-mini (Letta blog, 2025) | Apache-2.0 | 25,876 |\n| [Zep / Graphiti](https://github.com/getzep/graphiti) | Temporal knowledge graph (Neo4j/FalkorDB/Neptune), episodes + entities + facts | Bi-temporal edges: new facts invalidate old ones instead of deleting; validity windows kept | DMR 94.8% (Zep paper); LongMemEval 90.2, LoCoMo 94.7 (Zep research page, gpt-5.4 judge) | Graphiti Apache-2.0; Zep hosted is commercial (Community Edition deprecated) | Graphiti 34,058; Zep examples repo 5,063 |\n| [Hindsight](https://github.com/hindsightai/hindsight) | PostgreSQL + pgvector, four networks (world facts / experiences / opinions / observations) in isolated banks | retain/recall/reflect; background consolidation rebuilds observations and mental models | LongMemEval-S 94.6, LoCoMo 92.0, BEAM-1M 73.9 (vendor); paper: LongMemEval 91.4, LoCoMo 89.61 | MIT (full server) | 77,222 |\n| [MemOS](https://github.com/MemTensor/MemOS) | Hybrid memory OS: plaintext / activation / parametric memory in MemCubes, hybrid retrieval | Memory scheduling, merging and cross-task skill reuse; self-evolving updates | LoCoMo 88.83, LongMemEval 89.20 (MemOS README, read 2026-11-02) | Apache-2.0 | 12,733 |\n| [Cognee](https://github.com/topoteretes/cognee) | Knowledge graph + vector store, ECL (extract-cognify-load) pipeline | Re-cognify on new data; graph pruning/memify operations | LoCoMo 83.48, LongMemEval 51.80 in MemOS-run OmniMemEval comparison (competitor-run, not vendor) | Apache-2.0 | 34,312 |\n| [Supermemory](https://github.com/supermemoryai/supermemory) | Memory/context engine, user profiles + document search, local-first option | Profile extraction and updating from conversations and documents | LongMemEval 85.2 with Gemini-3 Pro (vendor report) | MIT (repo) | 32,380 |\n| [Honcho](https://github.com/plastic-labs/honcho) | Peer representations (people/groups) with async background reasoning | Continuous inference updates representations; dialectic Q&A over the model of a peer | LongMemEval-S 90.4 (vendor evals) | AGPL-3.0 | 8,646 |\n| [LangMem](https://github.com/langchain-ai/langmem) | LangGraph store; semantic / episodic / procedural memory types | Hot-path memory tools plus background extraction and consolidation | LoCoMo 58.10 when run by the Mem0 paper (2025, gpt-4o-mini; not vendor-run) | MIT | 1,836 |\n| [A-mem](https://github.com/agiresearch/A-mem) | Zettelkasten-style linked notes with LLM-generated keywords/tags/context | New notes trigger link creation and evolution of neighbouring notes | LoCoMo 48.38 when run by the Mem0 paper (2025; not vendor-run) | MIT (research repo) | 1,247 |\n\n**How to read this table:** pick by storage shape and update semantics first (facts that change → temporal graph; agent-owned state → Letta; drop-in personalization → Mem0/Hindsight), then run LongMemEval/LoCoMo/BEAM on your own harness before believing any score above.\n"
+
+COMPARISON_ZH = '## 记忆系统对比（核查于 2026-12-31）\n\n> Star 数与 license 于 2026-12-31 读自各项目 GitHub 仓库 / LICENSE 文件。Benchmark 分数除注明外均为**厂商自报**，答题/判分模型与 harness 各不相同——跨厂商差距只能当营销级参考，不是受控排名（见 Mem0 ↔ Zep 的 LoCoMo 争议）。来源：各项目 README/论文与 aiagentmemory.org 2026-12-29 对比页。\n\n| 系统 | 存储方式 | 更新 / 遗忘机制 | 公开 benchmark（自报） | License | GitHub stars（2026-12-31） |\n|---|---|---|---|---|---:|\n| [Mem0](https://github.com/mem0ai/mem0) | 向量库（平台版加图/KV），user/session/agent 三级作用域 | LLM 抽取后 ADD/UPDATE/DELETE/NOOP 对账；有删除 API，默认不自动衰减 | LoCoMo 92.5、LongMemEval 94.4、BEAM-1M 64.1（Mem0 README/研究页） | Apache-2.0 | 71,173 |\n| [Letta](https://github.com/letta-ai/letta)（原 MemGPT） | 分层：core（上下文块）/ recall（消息历史）/ archival（向量搜索），Postgres 或 SQLite | Agent 用工具自改记忆；上下文压缩/摘要；archival 只追加可搜索 | 纯文件系统 agent LoCoMo 74.0，gpt-4o-mini（Letta 博客，2025） | Apache-2.0 | 25,876 |\n| [Zep / Graphiti](https://github.com/getzep/graphiti) | 时序知识图谱（Neo4j/FalkorDB/Neptune），episodes+实体+事实 | 双时态边：新事实使旧事实失效而非删除，保留有效期 | DMR 94.8%（Zep 论文）；LongMemEval 90.2、LoCoMo 94.7（Zep 研究页，gpt-5.4 判分） | Graphiti Apache-2.0；Zep 托管版商业（社区版已弃用） | Graphiti 34,058；Zep 示例仓库 5,063 |\n| [Hindsight](https://github.com/hindsightai/hindsight) | PostgreSQL+pgvector，四类网络（世界事实/经历/观点/观察），bank 隔离 | retain/recall/reflect；后台整合重建 observations 与 mental models | LongMemEval-S 94.6、LoCoMo 92.0、BEAM-1M 73.9（厂商）；论文 LongMemEval 91.4、LoCoMo 89.61 | MIT（完整服务端） | 77,222 |\n| [MemOS](https://github.com/MemTensor/MemOS) | 混合记忆 OS：明文/激活/参数记忆装进 MemCube，混合检索 | 记忆调度、合并与跨任务技能复用，自演化更新 | LoCoMo 88.83、LongMemEval 89.20（MemOS README，2026-11-02 读） | Apache-2.0 | 12,733 |\n| [Cognee](https://github.com/topoteretes/cognee) | 知识图谱+向量库，ECL（抽取-认知-加载）流水线 | 新数据重新 cognify；图修剪/memify 操作 | MemOS 跑的 OmniMemEval 对比中 LoCoMo 83.48、LongMemEval 51.80（竞品跑分，非厂商） | Apache-2.0 | 34,312 |\n| [Supermemory](https://github.com/supermemoryai/supermemory) | 记忆/上下文引擎，用户画像+文档搜索，可本地优先 | 从对话与文档抽取并更新画像 | LongMemEval 85.2，Gemini-3 Pro（厂商报告） | MIT（仓库） | 32,380 |\n| [Honcho](https://github.com/plastic-labs/honcho) | Peer（人/群体）表征，异步后台推理 | 持续推断更新表征；对 peer 模型做辩证问答 | LongMemEval-S 90.4（厂商评测） | AGPL-3.0 | 8,646 |\n| [LangMem](https://github.com/langchain-ai/langmem) | LangGraph store；语义/情景/程序三类记忆 | 热路径记忆工具加后台抽取与整合 | Mem0 论文跑分 LoCoMo 58.10（2025，gpt-4o-mini，非厂商） | MIT | 1,836 |\n| [A-mem](https://github.com/agiresearch/A-mem) | Zettelkasten 式链接笔记，LLM 生成关键词/标签/上下文 | 新笔记触发建链并演化邻近笔记 | Mem0 论文跑分 LoCoMo 48.38（2025，非厂商） | MIT（研究仓库） | 1,247 |\n\n**怎么读这张表：** 先按存储形态与更新语义选（事实会变→时序图；agent 自有状态→Letta；开箱个性化→Mem0/Hindsight），再用自己的 harness 跑 LongMemEval/LoCoMo/BEAM，别直接信上面的分数。\n'
 
 
 def build_en():
@@ -64,6 +71,8 @@ def build_en():
 # 🧠 Awesome LLM Memory
 
 ### Your agent forgets. This list helps it remember — correctly.
+
+![Awesome LLM Memory social preview](assets/social-preview.svg)
 
 A curated map of **LLM & agent memory**: **{len(entries)} papers, frameworks, benchmarks and datasets**, organized by the memory problem you're solving — representations, writing & forgetting, evaluation — not just dumped in a pile.
 
@@ -105,7 +114,8 @@ A curated map of **LLM & agent memory**: **{len(entries)} papers, frameworks, be
 - [7. Writing / Updating / Forgetting](#7-writing--updating--forgetting) — {len(bucket.get('write_update_forget', []))} entries
 - [8. Benchmarks & Evaluation](#8-benchmarks--evaluation) — {len(bucket.get('benchmarks_evaluation', []))} entries
 - [9. Datasets](#9-datasets) — {len(bucket.get('datasets', []))} entries
-- [10. Related Awesome Lists](#10-related-awesome-lists)
+- [10. Related Awesome Lists](#10-related-awesome-lists) — {len(bucket.get('related_awesome', []))} entries
+- [Memory systems compared](#memory-systems-compared-checked-2026-12-31)
 - [FAQ](#faq)
 - [Contributing](#contributing)
 - [Star History](#star-history)
@@ -126,7 +136,10 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 - **How to add entries?** Follow [CONTRIBUTING.md](CONTRIBUTING.md) and open a PR.
 
 ## Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md). Missing a paper, framework or benchmark? PRs are welcome — one entry, one line, key idea included.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Missing a paper, framework or benchmark? PRs are welcome — one entry, one line, key idea included. New entries should include `key_idea` (English) and `key_idea_zh` (中文) in `data/entries.yaml`; README files are generated by `scripts/build_readme.py`, so edit the data/template, not the README.
+
+## License
+[CC0 1.0 Universal](LICENSE) — public domain dedication. Copy, remix and reuse freely.
 
 ## Star History
 
@@ -136,6 +149,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Missing a paper, framework or benchmark?
     lines.append("## 0. Starter Paths (Researcher / Builder / Product)")
     lines.append("- See [docs/starter-paths.md](docs/starter-paths.md)")
     lines.append("")
+    lines.append(COMPARISON_EN)
 
     for idx, (title, key) in enumerate(SECTIONS_EN, start=1):
         lines.append(f"## {idx}. {title}")
@@ -156,6 +170,12 @@ def build_zh():
     lines = []
     lines.append("# awesome-llm-memory")
     lines.append("")
+    lines.append('<div align="center">')
+    lines.append("")
+    lines.append("![Awesome LLM Memory social preview](assets/social-preview.svg)")
+    lines.append("")
+    lines.append("</div>")
+    lines.append("")
     lines.append("> LLM/Agent Memory 资源清单：论文、仓库、评测、数据集。")
     lines.append("")
     lines.append(f"**最后更新：{date.today().isoformat()}**")
@@ -166,6 +186,7 @@ def build_zh():
     lines.append("## 0. 入门路径（研究 / 工程 / 产品）")
     lines.append("- 见 [docs/starter-paths.md](docs/starter-paths.md)")
     lines.append("")
+    lines.append(COMPARISON_ZH)
 
     for idx, (title, key) in enumerate(SECTIONS_ZH, start=1):
         lines.append(f"## {idx}. {title}")
@@ -173,17 +194,20 @@ def build_zh():
         if items:
             lines.extend(table_header("zh"))
             for e in items:
-                lines.append(row(e))
+                lines.append(row(e, "zh"))
         else:
             lines.append("_暂无条目——欢迎[提交 PR](CONTRIBUTING.md)补充。_")
         lines.append("")
 
     lines.append("## FAQ")
     lines.append("- **这个列表保证质量或安全性吗？** 不保证。这是 best-effort 的持续维护型整理。")
-    lines.append("- **如何新增条目？** 按 [CONTRIBUTING.md](CONTRIBUTING.md) 的格式提交 PR。")
+    lines.append("- **如何新增条目？** 在 `data/entries.yaml` 加条目（含英文 `key_idea` 与中文 `key_idea_zh`），README 由 `scripts/build_readme.py` 生成，不要直接改 README。")
     lines.append("")
     lines.append("## 参与贡献")
     lines.append("见 [CONTRIBUTING.md](CONTRIBUTING.md)")
+    lines.append("")
+    lines.append("## License")
+    lines.append("[CC0 1.0 Universal](LICENSE)——公有领域奉献，可自由复制、改编与复用。")
     return "\n".join(lines)
 
 
