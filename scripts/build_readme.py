@@ -59,15 +59,79 @@ def row(e):
 
 def build_en():
     c = Counter(x["type"] for x in entries)
-    lines = []
-    lines.append("# awesome-llm-memory")
-    lines.append("")
-    lines.append("> Curated resources for LLM/Agent memory: papers, repos, benchmarks, and datasets.")
-    lines.append("")
-    lines.append(f"**Last updated: {date.today().isoformat()}**")
-    lines.append(f"**Stats:** {len(entries)} entries · Paper {c.get('Paper',0)} · Repo {c.get('Repo',0)} · Benchmark {c.get('Benchmark',0)} · Dataset {c.get('Dataset',0)}")
-    lines.append("")
-    lines.append("English | [中文](./README.zh-CN.md)")
+    header = f"""<div align="center">
+
+# 🧠 Awesome LLM Memory
+
+### Your agent forgets. This list helps it remember — correctly.
+
+A curated map of **LLM & agent memory**: **{len(entries)} papers, frameworks, benchmarks and datasets**, organized by the memory problem you're solving — representations, writing & forgetting, evaluation — not just dumped in a pile.
+
+[![Stars](https://img.shields.io/github/stars/chenhuiyu/awesome-llm-memory?style=social)](https://github.com/chenhuiyu/awesome-llm-memory/stargazers)
+[![Forks](https://img.shields.io/github/forks/chenhuiyu/awesome-llm-memory?style=social)](https://github.com/chenhuiyu/awesome-llm-memory/network/members)
+[![License](https://img.shields.io/github/license/chenhuiyu/awesome-llm-memory)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/awesome-llm-memory)](https://github.com/chenhuiyu/awesome-llm-memory/commits)
+[![CI](https://github.com/chenhuiyu/awesome-llm-memory/actions/workflows/auto-update.yml/badge.svg)](https://github.com/chenhuiyu/awesome-llm-memory/actions/workflows/auto-update.yml)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+[Why bookmark this](#why-bookmark-this-list) · [Table of Contents](#table-of-contents) · [Starter Paths](#0-starter-paths-researcher--builder--product) · [中文版](./README.zh-CN.md) · [Contributing](CONTRIBUTING.md)
+
+**Last updated: {date.today().isoformat()}** · **Stats:** {len(entries)} entries · Paper {c.get('Paper', 0)} · Repo {c.get('Repo', 0)} · Benchmark {c.get('Benchmark', 0)} · Dataset {c.get('Dataset', 0)}
+
+</div>
+
+> ⭐ **Star this repo if it saves you a week of paper-hunting.** Stars help other agent builders find it — and they're the signal to keep the daily updates coming.
+
+## Why bookmark this list?
+
+- 🗺️ **Organized by problem, not by hype** — summary / vector / graph / hybrid representations, writing, updating and forgetting, each in its own section with the key idea in one line.
+- 🏗️ **Real systems, not only papers** — Mem0, Letta (MemGPT), Zep / Graphiti, A-mem, MemOS, Hindsight and more, side by side with the research behind them.
+- 🧪 **Evaluation included** — {c.get('Benchmark', 0)} benchmarks and {c.get('Dataset', 0)} datasets (LongMemEval, LOCOMO, BEAM, MemoryAgentBench…) so you can prove memory works instead of only demoing it.
+- 🚀 **Starter paths for three audiences** — researcher, builder and product reading routes in [docs/starter-paths.md](docs/starter-paths.md), plus a [taxonomy](docs/taxonomy.md) to place any new paper in minutes.
+- 🔄 **Kept fresh automatically** — a daily arXiv + seed-list scan regenerates the entries and opens an update PR, so the list doesn't rot.
+- 🌏 **Bilingual** — a full [中文版](./README.zh-CN.md) alongside the English original.
+
+## Table of Contents
+
+- [Why bookmark this list?](#why-bookmark-this-list)
+- [Choose a memory problem](#choose-a-memory-problem)
+- [0. Starter Paths (Researcher / Builder / Product)](#0-starter-paths-researcher--builder--product)
+- [1. Surveys & Taxonomies](#1-surveys--taxonomies) — {len(bucket.get('surveys_taxonomies', []))} entries
+- [2. Systems & Frameworks](#2-systems--frameworks-stateful-agents--memory-managers) — {len(bucket.get('systems_frameworks', []))} entries
+- [3. Memory Representations — summary/notes](#3-memory-representations--summarynotes) — {len(bucket.get('repr_summary_notes', []))} entries
+- [4. Memory Representations — vector / retrieval memory](#4-memory-representations--vector--retrieval-memory) — {len(bucket.get('repr_vector_retrieval', []))} entries
+- [5. Memory Representations — graph / knowledge memory](#5-memory-representations--graph--knowledge-memory) — {len(bucket.get('repr_graph_knowledge', []))} entries
+- [6. Memory Representations — hybrid / hierarchical](#6-memory-representations--hybrid--hierarchical) — {len(bucket.get('repr_hybrid_hierarchical', []))} entries
+- [7. Writing / Updating / Forgetting](#7-writing--updating--forgetting) — {len(bucket.get('write_update_forget', []))} entries
+- [8. Benchmarks & Evaluation](#8-benchmarks--evaluation) — {len(bucket.get('benchmarks_evaluation', []))} entries
+- [9. Datasets](#9-datasets) — {len(bucket.get('datasets', []))} entries
+- [10. Related Awesome Lists](#10-related-awesome-lists)
+- [FAQ](#faq)
+- [Contributing](#contributing)
+- [Star History](#star-history)
+
+## Choose a memory problem
+
+| Observed failure | Start with | Check on a held-out conversation |
+| --- | --- | --- |
+| A correction leaves the old fact active | [Updates and forgetting](#7-writing--updating--forgetting) | Ask again after correcting a preference |
+| A retrieval hit comes from the wrong session | [Benchmarks](#8-benchmarks--evaluation) | Repeat names across unrelated conversations |
+| The system cannot explain where a fact came from | [Datasets](#9-datasets) | Keep the source turn with each gold answer |
+
+For an implementation exercise, follow a repeated ticket through [Support Memory](https://github.com/chenhuiyu/support-memory) and compare the original evidence with the reused answer."""
+    footer = """## FAQ
+- **How is this different from a RAG list?** RAG retrieves documents; memory decides what to write, update, forget and recall across sessions. Retrieval is one section here, not the whole story.
+- **How often is it updated?** Daily — an automated arXiv + seed-list scan regenerates the entries and opens a PR (see the CI badge at the top).
+- **Does this list guarantee quality or safety?** No. This is best-effort curation and is continuously improved.
+- **How to add entries?** Follow [CONTRIBUTING.md](CONTRIBUTING.md) and open a PR.
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md). Missing a paper, framework or benchmark? PRs are welcome — one entry, one line, key idea included.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=chenhuiyu/awesome-llm-memory&type=Date)](https://star-history.com/#chenhuiyu/awesome-llm-memory&Date)"""
+    lines = header.split("\n")
     lines.append("")
     lines.append("## 0. Starter Paths (Researcher / Builder / Product)")
     lines.append("- See [docs/starter-paths.md](docs/starter-paths.md)")
@@ -75,19 +139,17 @@ def build_en():
 
     for idx, (title, key) in enumerate(SECTIONS_EN, start=1):
         lines.append(f"## {idx}. {title}")
-        lines.extend(table_header("en"))
-        for e in bucket.get(key, []):
-            lines.append(row(e))
+        items = bucket.get(key, [])
+        if items:
+            lines.extend(table_header("en"))
+            for e in items:
+                lines.append(row(e))
+        else:
+            lines.append("_No entries yet — know a related awesome list? [Contributions welcome](CONTRIBUTING.md)._")
         lines.append("")
 
-    lines.append("## FAQ")
-    lines.append("- **Does this list guarantee quality or safety?** No. This is best-effort curation and is continuously improved.")
-    lines.append("- **How to add entries?** Follow [CONTRIBUTING.md](CONTRIBUTING.md) and open a PR.")
-    lines.append("")
-    lines.append("## Contributing")
-    lines.append("See [CONTRIBUTING.md](CONTRIBUTING.md)")
+    lines.extend(footer.split("\n"))
     return "\n".join(lines)
-
 
 def build_zh():
     c = Counter(x["type"] for x in entries)
@@ -107,9 +169,13 @@ def build_zh():
 
     for idx, (title, key) in enumerate(SECTIONS_ZH, start=1):
         lines.append(f"## {idx}. {title}")
-        lines.extend(table_header("zh"))
-        for e in bucket.get(key, []):
-            lines.append(row(e))
+        items = bucket.get(key, [])
+        if items:
+            lines.extend(table_header("zh"))
+            for e in items:
+                lines.append(row(e))
+        else:
+            lines.append("_暂无条目——欢迎[提交 PR](CONTRIBUTING.md)补充。_")
         lines.append("")
 
     lines.append("## FAQ")
