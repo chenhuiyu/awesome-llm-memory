@@ -23,6 +23,18 @@ A curated map of **LLM & agent memory**: **219 papers, frameworks, benchmarks an
 
 > ⭐ **Star this repo if it saves you a week of paper-hunting.** Stars help other agent builders find it — and they're the signal to keep the daily updates coming.
 
+### Which part of memory failed?
+
+A customer switches from order A to B. The assistant still answers about A. Before choosing a benchmark, inspect three artifacts in order.
+
+| Artifact | Diagnostic question | What to measure |
+| --- | --- | --- |
+| Stored record | Was B written with the right owner and timestamp? | Correct updates per requested change |
+| Retrieved context | Did B appear in the evidence for this turn? | Recall at a fixed context budget |
+| Final answer | Did the answer use B when both records were present? | Correct entity selection given sufficient evidence |
+
+Keep the answer model and context budget fixed when comparing retrieval methods. For an application example, see [Support Memory](https://github.com/chenhuiyu/support-memory).
+
 ## Why bookmark this list?
 
 - 🗺️ **Organized by problem, not by hype** — summary / vector / graph / hybrid representations, writing, updating and forgetting, each in its own section with the key idea in one line.
