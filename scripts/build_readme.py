@@ -91,6 +91,18 @@ A curated map of **LLM & agent memory**: **{len(entries)} papers, frameworks, be
 
 > ⭐ **Star this repo if it saves you a week of paper-hunting.** Stars help other agent builders find it — and they're the signal to keep the daily updates coming.
 
+### Which part of memory failed?
+
+A customer switches from order A to B. The assistant still answers about A. Before choosing a benchmark, inspect three artifacts in order.
+
+| Artifact | Diagnostic question | What to measure |
+| --- | --- | --- |
+| Stored record | Was B written with the right owner and timestamp? | Correct updates per requested change |
+| Retrieved context | Did B appear in the evidence for this turn? | Recall at a fixed context budget |
+| Final answer | Did the answer use B when both records were present? | Correct entity selection given sufficient evidence |
+
+Keep the answer model and context budget fixed when comparing retrieval methods. For an application example, see [Support Memory](https://github.com/chenhuiyu/support-memory).
+
 ## Why bookmark this list?
 
 - 🗺️ **Organized by problem, not by hype** — summary / vector / graph / hybrid representations, writing, updating and forgetting, each in its own section with the key idea in one line.
@@ -182,6 +194,7 @@ def build_zh():
     lines.append(f"**统计：** 共 {len(entries)} 条 · Paper {c.get('Paper',0)} · Repo {c.get('Repo',0)} · Benchmark {c.get('Benchmark',0)} · Dataset {c.get('Dataset',0)}")
     lines.append("")
     lines.append("[English](./README.md) | 中文")
+    lines.append("\n### 记忆在哪一步出错？\n\n用户从订单 A 切换到 B，助手却还在回答 A。先查三个中间结果，再挑评测基准。\n\n| 检查位置 | 诊断问题 | 适合记录的指标 |\n| --- | --- | --- |\n| 存储记录 | B 是否写入正确的用户和时间范围？ | 请求更新中正确写入的比例 |\n| 检索上下文 | 这一轮的证据里能找到 B 吗？ | 固定上下文预算下的召回率 |\n| 最终回答 | A、B 同时出现时，回答用了哪一单？ | 证据充分时的实体选择准确率 |\n\n对比检索方法时固定回答模型和上下文预算。应用案例见 [Support Memory](https://github.com/chenhuiyu/support-memory)。")
     lines.append("")
     lines.append("## 0. 入门路径（研究 / 工程 / 产品）")
     lines.append("- 见 [docs/starter-paths.md](docs/starter-paths.md)")
