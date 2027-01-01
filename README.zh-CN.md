@@ -9,7 +9,7 @@
 > LLM/Agent Memory 资源清单：论文、仓库、评测、数据集。
 
 **最后更新：2026-12-31**
-**统计：** 共 219 条 · Paper 135 · Repo 35 · Benchmark 32 · Dataset 17
+**统计：** 共 220 条 · Paper 136 · Repo 35 · Benchmark 32 · Dataset 17
 
 [English](./README.md) | 中文
 
@@ -230,6 +230,7 @@
 | [MEMOIR](https://arxiv.org/abs/2611.07631) | 2026 | Paper | long | Screens memory merges for evidence preservation and revises retrieval priorities using answer attribution. |
 | [Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents](https://arxiv.org/abs/2607.13591) | 2026 | Paper | long | Learns backend-agnostic memory retrieval and consolidation policies online using contextual bandits and task feedback. |
 | [MemRefine](https://arxiv.org/abs/2606.13177) | 2026 | Paper | long | Uses an LLM judge to merge, delete, or preserve memories under a fixed storage budget. |
+| [MixUA](https://arxiv.org/abs/2611.10439) | 2026 | Paper | long | 把用户与 Agent 的交互轨迹提炼成经验，再分别写入用户-Agent 对、用户、Agent 或全局作用域。 |
 | [The Epistemics of Agent Memory](https://arxiv.org/abs/2609.33013) | 2026 | Paper | long | Studies consolidation decisions and evaluates when experience should be abstracted under token constraints. |
 
 ## 8. 基准与评测

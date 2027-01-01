@@ -6,7 +6,7 @@
 
 ![Awesome LLM Memory social preview](assets/social-preview.svg)
 
-A curated map of **LLM & agent memory**: **219 papers, frameworks, benchmarks and datasets**, organized by the memory problem you're solving — representations, writing & forgetting, evaluation — not just dumped in a pile.
+A curated map of **LLM & agent memory**: **220 papers, frameworks, benchmarks and datasets**, organized by the memory problem you're solving — representations, writing & forgetting, evaluation — not just dumped in a pile.
 
 [![Stars](https://img.shields.io/github/stars/chenhuiyu/awesome-llm-memory?style=social)](https://github.com/chenhuiyu/awesome-llm-memory/stargazers)
 [![Forks](https://img.shields.io/github/forks/chenhuiyu/awesome-llm-memory?style=social)](https://github.com/chenhuiyu/awesome-llm-memory/network/members)
@@ -17,7 +17,7 @@ A curated map of **LLM & agent memory**: **219 papers, frameworks, benchmarks an
 
 [Why bookmark this](#why-bookmark-this-list) · [Table of Contents](#table-of-contents) · [Starter Paths](#0-starter-paths-researcher--builder--product) · [中文版](./README.zh-CN.md) · [Contributing](CONTRIBUTING.md)
 
-**Last updated: 2026-12-31** · **Stats:** 219 entries · Paper 135 · Repo 35 · Benchmark 32 · Dataset 17
+**Last updated: 2026-12-31** · **Stats:** 220 entries · Paper 136 · Repo 35 · Benchmark 32 · Dataset 17
 
 </div>
 
@@ -55,7 +55,7 @@ Keep the answer model and context budget fixed when comparing retrieval methods.
 - [4. Memory Representations — vector / retrieval memory](#4-memory-representations--vector--retrieval-memory) — 24 entries
 - [5. Memory Representations — graph / knowledge memory](#5-memory-representations--graph--knowledge-memory) — 10 entries
 - [6. Memory Representations — hybrid / hierarchical](#6-memory-representations--hybrid--hierarchical) — 26 entries
-- [7. Writing / Updating / Forgetting](#7-writing--updating--forgetting) — 30 entries
+- [7. Writing / Updating / Forgetting](#7-writing--updating--forgetting) — 31 entries
 - [8. Benchmarks & Evaluation](#8-benchmarks--evaluation) — 39 entries
 - [9. Datasets](#9-datasets) — 17 entries
 - [10. Related Awesome Lists](#10-related-awesome-lists) — 6 entries
@@ -280,6 +280,7 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 | [MEMOIR](https://arxiv.org/abs/2611.07631) | 2026 | Paper | long | Screens memory merges for evidence preservation and revises retrieval priorities using answer attribution. |
 | [Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents](https://arxiv.org/abs/2607.13591) | 2026 | Paper | long | Learns backend-agnostic memory retrieval and consolidation policies online using contextual bandits and task feedback. |
 | [MemRefine](https://arxiv.org/abs/2606.13177) | 2026 | Paper | long | Uses an LLM judge to merge, delete, or preserve memories under a fixed storage budget. |
+| [MixUA](https://arxiv.org/abs/2611.10439) | 2026 | Paper | long | Distills user-agent trajectories into lessons and writes each one to a pair, user, agent, or global scope. |
 | [The Epistemics of Agent Memory](https://arxiv.org/abs/2609.33013) | 2026 | Paper | long | Studies consolidation decisions and evaluates when experience should be abstracted under token constraints. |
 
 ## 8. Benchmarks & Evaluation

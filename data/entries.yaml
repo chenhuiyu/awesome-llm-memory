@@ -749,6 +749,15 @@
   - https://arxiv.org/abs/2606.13177
   category: write_update_forget
   source: curated-2026-12
+- name: MixUA
+  year: 2026
+  type: Paper
+  scope: long
+  key_idea: Distills user-agent trajectories into lessons and writes each one to a pair, user, agent, or global scope.
+  key_idea_zh: 把用户与 Agent 的交互轨迹提炼成经验，再分别写入用户-Agent 对、用户、Agent 或全局作用域。
+  links:
+  - https://arxiv.org/abs/2611.10439
+  category: write_update_forget
 - name: The Epistemics of Agent Memory
   year: 2026
   type: Paper
