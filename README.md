@@ -6,7 +6,7 @@
 
 ![Awesome LLM Memory social preview](assets/social-preview.svg)
 
-A curated map of **LLM & agent memory**: **219 papers, frameworks, benchmarks and datasets**, organized by the memory problem you're solving — representations, writing & forgetting, evaluation — not just dumped in a pile.
+A curated map of **LLM & agent memory**: **240 papers, frameworks, benchmarks and datasets**, organized by the memory problem you're solving — representations, writing & forgetting, evaluation — not just dumped in a pile.
 
 [![Stars](https://img.shields.io/github/stars/chenhuiyu/awesome-llm-memory?style=social)](https://github.com/chenhuiyu/awesome-llm-memory/stargazers)
 [![Forks](https://img.shields.io/github/forks/chenhuiyu/awesome-llm-memory?style=social)](https://github.com/chenhuiyu/awesome-llm-memory/network/members)
@@ -17,7 +17,7 @@ A curated map of **LLM & agent memory**: **219 papers, frameworks, benchmarks an
 
 [Why bookmark this](#why-bookmark-this-list) · [Table of Contents](#table-of-contents) · [Starter Paths](#0-starter-paths-researcher--builder--product) · [中文版](./README.zh-CN.md) · [Contributing](CONTRIBUTING.md)
 
-**Last updated: 2026-12-31** · **Stats:** 219 entries · Paper 135 · Repo 35 · Benchmark 32 · Dataset 17
+**Last updated: 2027-01-02** · **Stats:** 240 entries · Paper 153 · Repo 38 · Benchmark 32 · Dataset 17
 
 </div>
 
@@ -49,13 +49,13 @@ Keep the answer model and context budget fixed when comparing retrieval methods.
 - [Why bookmark this list?](#why-bookmark-this-list)
 - [Choose a memory problem](#choose-a-memory-problem)
 - [0. Starter Paths (Researcher / Builder / Product)](#0-starter-paths-researcher--builder--product)
-- [1. Surveys & Taxonomies](#1-surveys--taxonomies) — 11 entries
-- [2. Systems & Frameworks](#2-systems--frameworks-stateful-agents--memory-managers) — 19 entries
-- [3. Memory Representations — summary/notes](#3-memory-representations--summarynotes) — 37 entries
+- [1. Surveys & Taxonomies](#1-surveys--taxonomies) — 12 entries
+- [2. Systems & Frameworks](#2-systems--frameworks-stateful-agents--memory-managers) — 20 entries
+- [3. Memory Representations — summary/notes](#3-memory-representations--summarynotes) — 53 entries
 - [4. Memory Representations — vector / retrieval memory](#4-memory-representations--vector--retrieval-memory) — 24 entries
-- [5. Memory Representations — graph / knowledge memory](#5-memory-representations--graph--knowledge-memory) — 10 entries
+- [5. Memory Representations — graph / knowledge memory](#5-memory-representations--graph--knowledge-memory) — 11 entries
 - [6. Memory Representations — hybrid / hierarchical](#6-memory-representations--hybrid--hierarchical) — 26 entries
-- [7. Writing / Updating / Forgetting](#7-writing--updating--forgetting) — 30 entries
+- [7. Writing / Updating / Forgetting](#7-writing--updating--forgetting) — 32 entries
 - [8. Benchmarks & Evaluation](#8-benchmarks--evaluation) — 39 entries
 - [9. Datasets](#9-datasets) — 17 entries
 - [10. Related Awesome Lists](#10-related-awesome-lists) — 6 entries
@@ -77,7 +77,6 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 ## 0. Starter Paths (Researcher / Builder / Product)
 - See [docs/starter-paths.md](docs/starter-paths.md)
 
-<!-- comparison -->
 ## Memory systems compared (checked 2026-12-31)
 
 > Stars and licenses were read from each project's GitHub repo / LICENSE file on 2026-12-31. Benchmark scores are **vendor self-reported** unless noted, with different answer/judge models and harnesses — treat cross-vendor gaps as marketing-grade, not a controlled ranking (see the Mem0 ↔ Zep LoCoMo dispute). Sources: project READMEs/papers and the 2026-12-29 comparison at aiagentmemory.org.
@@ -111,6 +110,7 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 | [Graph-based Agent Memory: Taxonomy, Techniques, and Applications](https://arxiv.org/pdf/2602.05665) | 2026 | Paper | long | Systematically reviews memory methods, organizes design dimensions, and highlights open research gaps. |
 | [Learning to Remember](https://arxiv.org/abs/2610.35089) | 2026 | Paper | long | Surveys nonparametric and parametric memory plus agent evolution across the memory lifecycle. |
 | [Memory for Autonomous LLM Agents](https://arxiv.org/abs/2603.07670) | 2026 | Paper | long | Reviews agent memory mechanisms, evaluation, and engineering trade-offs across the write, manage, and read lifecycle. |
+| [When Does Prediction Help Planning? A Survey of World Models for Language Agents](http://arxiv.org/abs/2612.51000v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
 
 ## 2. Systems & Frameworks (stateful agents / memory managers)
 | Name | Year | Type | Memory Scope | Key Idea |
@@ -125,6 +125,7 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 | [Memori](https://github.com/MemoriLabs/Memori) | 2025 | Repo | long | Agent-native, LLM-agnostic memory infra extracting structured entity/event/fact records from execution traces. |
 | [OpenMemory (Mem0 MCP)](https://github.com/mem0ai/mem0-mcp) | 2025 | Repo | user | MCP server exposing Mem0 memory to any MCP client — memory as a shared tool, not per-app silo. |
 | [Supermemory](https://github.com/supermemoryai/supermemory) | 2025 | Repo | user | Fast memory/context engine and app, runnable locally; profiles plus document search in one API. |
+| [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](http://arxiv.org/abs/2612.51061v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
 | [EverOS (formerly EverMemOS)](https://github.com/EverMind-AI/EverOS) | Unknown | Repo | long | Provides a portable local-first memory layer shared across agents and applications. |
 | [Haystack](https://github.com/deepset-ai/haystack) | Unknown | Repo | short | Seed-curated memory resource for LLM/agent memory workflows. |
 | [Hindsight](https://github.com/hindsightai/hindsight) | Unknown | Repo | long | Implements structured agent memory with retention, retrieval, and reflection. |
@@ -172,9 +173,25 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 | [PERSONAMEM-v2](https://www.arxiv.org/pdf/2512.06688) | 2025 | Paper | long | Investigates memory-aware modeling to improve long-context reasoning, persistence, and adaptation. |
 | [StoryBench](https://arxiv.org/pdf/2506.13356) | 2025 | Paper | short | Defines evaluation settings and metrics for long-horizon memory, retrieval quality, and consistency. |
 | [WebChoreArena](https://arxiv.org/pdf/2506.01952) | 2025 | Paper | short | Investigates memory-aware modeling to improve long-context reasoning, persistence, and adaptation. |
+| [ATM-Bench](https://arxiv.org/pdf/2603.01990) | 2026 | Paper | short | Auto-added from curated seed lists; verify and refine notes. |
+| [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](http://arxiv.org/abs/2612.51130v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
+| [Clio: Long Video Generation with Memory Caching](http://arxiv.org/abs/2612.51172v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
 | [CloneMem](https://arxiv.org/pdf/2601.07023) | 2026 | Paper | long | Investigates memory-aware modeling to improve long-context reasoning, persistence, and adaptation. |
+| [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](http://arxiv.org/abs/2612.51120v1) | 2026 | Paper | short | Recent arXiv memory-related paper; note to be curated by maintainers. |
 | [Mem-Gallery](https://arxiv.org/pdf/2601.03515) | 2026 | Paper | long | Investigates memory-aware modeling to improve long-context reasoning, persistence, and adaptation. |
+| [Peacodec: Automatic Compressor Discovery with AI](http://arxiv.org/abs/2612.51023v1) | 2026 | Paper | short | Recent arXiv memory-related paper; note to be curated by maintainers. |
 | [RealMem](https://arxiv.org/pdf/2601.06966) | 2026 | Paper | long | Investigates memory-aware modeling to improve long-context reasoning, persistence, and adaptation. |
+| [Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts](http://arxiv.org/abs/2612.51085v1) | 2026 | Paper | short | Recent arXiv memory-related paper; note to be curated by maintainers. |
+| [SOFT v3: Fast and Exact Simulation of Fault-Tolerant Quantum Circuits under Coherent Noise](http://arxiv.org/abs/2612.51010v1) | 2026 | Paper | short | Recent arXiv memory-related paper; note to be curated by maintainers. |
+| [Spinor-of-adjoint representations in Vogel's theory](http://arxiv.org/abs/2612.51053v1) | 2026 | Paper | short | Recent arXiv memory-related paper; note to be curated by maintainers. |
+| [Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives](http://arxiv.org/abs/2612.50995v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
+| [Understanding the Principles and Techniques of Efficient LLM Inference](http://arxiv.org/abs/2612.51082v1) | 2026 | Paper | short | Recent arXiv memory-related paper; note to be curated by maintainers. |
+| [When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas](http://arxiv.org/abs/2612.51073v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
+| [Docs & benchmarks](https://github.com/jaylfc/taosmd/blob/master/docs/benchmarks.md) | Unknown | Repo | short | Auto-added from curated seed lists; verify and refine notes. |
+| [GitHub](https://github.com/strangeadvancedmarketing/Adam) | Unknown | Repo | short | Auto-added from curated seed lists; verify and refine notes. |
+| [Interactive Proof](https://strangeadvancedmarketing.github.io/Adam/showcase/ai-amnesia-solved.html) | Unknown | Paper | short | Auto-added from curated seed lists; verify and refine notes. |
+| [Live Demo](https://strangeadvancedmarketing.github.io/Adam/) | Unknown | Paper | short | Auto-added from curated seed lists; verify and refine notes. |
+| [LoCoMo study](https://github.com/pinto-notes/memory-study) | Unknown | Repo | short | Auto-added from curated seed lists; verify and refine notes. |
 
 ## 4. Memory Representations — vector / retrieval memory
 | Name | Year | Type | Memory Scope | Key Idea |
@@ -216,6 +233,7 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 | [HippoRAG 2](https://arxiv.org/abs/2502.14802) | 2025 | Paper | long | Adds passage nodes and deeper context integration to HippoRAG's graph memory. |
 | [MiniRAG](https://arxiv.org/abs/2501.06713) | 2025 | Paper | long | Lightweight graph RAG that still works with small on-device models. |
 | [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956) | 2025 | Paper | long | Integrates conversation and business data into a temporal graph that preserves evolving relationships. |
+| [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](http://arxiv.org/abs/2612.51111v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
 | [Graphiti](https://github.com/getzep/graphiti) | Unknown | Repo | long | Builds continuously updated temporal knowledge graphs for agent memory. |
 
 ## 6. Memory Representations — hybrid / hierarchical
@@ -277,10 +295,12 @@ For an implementation exercise, follow a repeated ticket through [Support Memory
 | [xRAG](https://arxiv.org/abs/2405.13792) | 2024 | Paper | short | One retrieved document compressed to a single embedding token for the LM. |
 | [Memory-R1](https://arxiv.org/abs/2508.19828) | 2025 | Paper | long | Uses reinforcement learning to train agents to manage and exploit external memories. |
 | [AgeMem](https://arxiv.org/abs/2601.01885) | 2026 | Paper | long | Learns unified short-term and long-term memory management through explicit tool actions. |
+| [Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory](http://arxiv.org/abs/2612.51095v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
 | [MEMOIR](https://arxiv.org/abs/2611.07631) | 2026 | Paper | long | Screens memory merges for evidence preservation and revises retrieval priorities using answer attribution. |
 | [Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents](https://arxiv.org/abs/2607.13591) | 2026 | Paper | long | Learns backend-agnostic memory retrieval and consolidation policies online using contextual bandits and task feedback. |
 | [MemRefine](https://arxiv.org/abs/2606.13177) | 2026 | Paper | long | Uses an LLM judge to merge, delete, or preserve memories under a fixed storage budget. |
 | [The Epistemics of Agent Memory](https://arxiv.org/abs/2609.33013) | 2026 | Paper | long | Studies consolidation decisions and evaluates when experience should be abstracted under token constraints. |
+| [WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](http://arxiv.org/abs/2612.51184v1) | 2026 | Paper | long | Recent arXiv memory-related paper; note to be curated by maintainers. |
 
 ## 8. Benchmarks & Evaluation
 | Name | Year | Type | Memory Scope | Key Idea |
